@@ -1,0 +1,3610 @@
+{
+  "gold": "data\\annotations\\final_v1\\gold.csv",
+  "n_ulasan": 150,
+  "hasil": {
+    "B1-LR_lama": {
+      "n_ulasan": 150,
+      "confusion_matrix_labels": [
+        "tidak_disebut",
+        "positif",
+        "negatif",
+        "netral"
+      ],
+      "confusion_matrix_gabungan": [
+        [
+          960,
+          2,
+          22,
+          0
+        ],
+        [
+          11,
+          2,
+          2,
+          0
+        ],
+        [
+          58,
+          0,
+          138,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0
+        ]
+      ],
+      "f1_pasangan": 0.7272727272727273,
+      "presisi_pasangan": 0.8284023668639053,
+      "recall_pasangan": 0.6481481481481481,
+      "f1_deteksi_micro": 0.7532467532467532,
+      "f1_deteksi_macro": 0.505490345223869,
+      "macro_f1_sentimen_rata2": 0.3069324355661565,
+      "ulasan_persis_sama": 0.52,
+      "per_aspek": {
+        "akun_login": {
+          "confusion_matrix": [
+            [
+              99,
+              0,
+              5,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              36,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 46,
+          "n_pred_disebut": 42,
+          "f1_pasangan": 0.8181818181818182,
+          "presisi_pasangan": 0.8571428571428571,
+          "recall_pasangan": 0.782608695652174,
+          "f1_deteksi": 0.8409090909090908,
+          "presisi_deteksi": 0.8809523809523809,
+          "recall_deteksi": 0.8043478260869565,
+          "macro_f1_sentimen": 0.29629629629629634,
+          "akurasi_sentimen": 0.782608695652174,
+          "akurasi_4_label": 0.9,
+          "kappa": 0.7611464968152867,
+          "distribusi_gold": {
+            "negatif": 44,
+            "tidak_disebut": 104,
+            "positif": 1,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "negatif": 42,
+            "tidak_disebut": 108
+          }
+        },
+        "registrasi_data": {
+          "confusion_matrix": [
+            [
+              119,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              17,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 26,
+          "n_pred_disebut": 23,
+          "f1_pasangan": 0.693877551020408,
+          "presisi_pasangan": 0.7391304347826086,
+          "recall_pasangan": 0.6538461538461539,
+          "f1_deteksi": 0.7346938775510203,
+          "presisi_deteksi": 0.782608695652174,
+          "recall_deteksi": 0.6923076923076923,
+          "macro_f1_sentimen": 0.39534883720930236,
+          "akurasi_sentimen": 0.6538461538461539,
+          "akurasi_4_label": 0.9066666666666666,
+          "kappa": 0.6600291403593975,
+          "distribusi_gold": {
+            "tidak_disebut": 124,
+            "negatif": 25,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 127,
+            "negatif": 23
+          }
+        },
+        "fitur_kesehatan": {
+          "confusion_matrix": [
+            [
+              119,
+              1,
+              3,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              16,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 27,
+          "n_pred_disebut": 25,
+          "f1_pasangan": 0.6923076923076923,
+          "presisi_pasangan": 0.72,
+          "recall_pasangan": 0.6666666666666666,
+          "f1_deteksi": 0.8076923076923077,
+          "presisi_deteksi": 0.84,
+          "recall_deteksi": 0.7777777777777778,
+          "macro_f1_sentimen": 0.44017094017094016,
+          "akurasi_sentimen": 0.6666666666666666,
+          "akurasi_4_label": 0.9133333333333333,
+          "kappa": 0.7075146242687865,
+          "distribusi_gold": {
+            "tidak_disebut": 123,
+            "negatif": 20,
+            "positif": 6,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 125,
+            "negatif": 22,
+            "positif": 3
+          }
+        },
+        "performa": {
+          "confusion_matrix": [
+            [
+              96,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              39,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 47,
+          "n_pred_disebut": 46,
+          "f1_pasangan": 0.8387096774193549,
+          "presisi_pasangan": 0.8478260869565217,
+          "recall_pasangan": 0.8297872340425532,
+          "f1_deteksi": 0.8387096774193549,
+          "presisi_deteksi": 0.8478260869565217,
+          "recall_deteksi": 0.8297872340425532,
+          "macro_f1_sentimen": 0.9069767441860465,
+          "akurasi_sentimen": 0.8297872340425532,
+          "akurasi_4_label": 0.9,
+          "kappa": 0.7662580511115729,
+          "distribusi_gold": {
+            "tidak_disebut": 103,
+            "negatif": 47
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 104,
+            "negatif": 46
+          }
+        },
+        "kemudahan_penggunaan": {
+          "confusion_matrix": [
+            [
+              137,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 11,
+          "n_pred_disebut": 2,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9133333333333333,
+          "kappa": -0.018808777429467634,
+          "distribusi_gold": {
+            "tidak_disebut": 139,
+            "negatif": 7,
+            "positif": 3,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 148,
+            "negatif": 2
+          }
+        },
+        "pembaruan_aplikasi": {
+          "confusion_matrix": [
+            [
+              107,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              0,
+              30,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 43,
+          "n_pred_disebut": 30,
+          "f1_pasangan": 0.8219178082191781,
+          "presisi_pasangan": 1.0,
+          "recall_pasangan": 0.6976744186046512,
+          "f1_deteksi": 0.8219178082191781,
+          "presisi_deteksi": 1.0,
+          "recall_deteksi": 0.6976744186046512,
+          "macro_f1_sentimen": 0.41666666666666663,
+          "akurasi_sentimen": 0.6976744186046512,
+          "akurasi_4_label": 0.9133333333333333,
+          "kappa": 0.7678571428571428,
+          "distribusi_gold": {
+            "negatif": 42,
+            "tidak_disebut": 107,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "negatif": 30,
+            "tidak_disebut": 120
+          }
+        },
+        "layanan_pelanggan": {
+          "confusion_matrix": [
+            [
+              146,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 4,
+          "n_pred_disebut": 0,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9733333333333334,
+          "kappa": 0.0,
+          "distribusi_gold": {
+            "tidak_disebut": 146,
+            "negatif": 2,
+            "netral": 1,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 150
+          }
+        },
+        "umum": {
+          "confusion_matrix": [
+            [
+              137,
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 12,
+          "n_pred_disebut": 1,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9133333333333333,
+          "kappa": -0.0077519379844965645,
+          "distribusi_gold": {
+            "tidak_disebut": 138,
+            "positif": 3,
+            "negatif": 9
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 149,
+            "positif": 1
+          }
+        }
+      }
+    },
+    "B1-LR_baru": {
+      "n_ulasan": 150,
+      "confusion_matrix_labels": [
+        "tidak_disebut",
+        "positif",
+        "negatif",
+        "netral"
+      ],
+      "confusion_matrix_gabungan": [
+        [
+          948,
+          2,
+          34,
+          0
+        ],
+        [
+          10,
+          2,
+          3,
+          0
+        ],
+        [
+          60,
+          0,
+          136,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0
+        ]
+      ],
+      "f1_pasangan": 0.696969696969697,
+      "presisi_pasangan": 0.7666666666666667,
+      "recall_pasangan": 0.6388888888888888,
+      "f1_deteksi_micro": 0.7272727272727272,
+      "f1_deteksi_macro": 0.485575256107171,
+      "macro_f1_sentimen_rata2": 0.3052839321622076,
+      "ulasan_persis_sama": 0.47333333333333333,
+      "per_aspek": {
+        "akun_login": {
+          "confusion_matrix": [
+            [
+              96,
+              0,
+              8,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              35,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 46,
+          "n_pred_disebut": 44,
+          "f1_pasangan": 0.7777777777777778,
+          "presisi_pasangan": 0.7954545454545454,
+          "recall_pasangan": 0.7608695652173914,
+          "f1_deteksi": 0.8,
+          "presisi_deteksi": 0.8181818181818182,
+          "recall_deteksi": 0.782608695652174,
+          "macro_f1_sentimen": 0.2916666666666667,
+          "akurasi_sentimen": 0.7608695652173914,
+          "akurasi_4_label": 0.8733333333333333,
+          "kappa": 0.7012578616352201,
+          "distribusi_gold": {
+            "negatif": 44,
+            "tidak_disebut": 104,
+            "positif": 1,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "negatif": 44,
+            "tidak_disebut": 106
+          }
+        },
+        "registrasi_data": {
+          "confusion_matrix": [
+            [
+              115,
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              18,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 26,
+          "n_pred_disebut": 28,
+          "f1_pasangan": 0.6666666666666666,
+          "presisi_pasangan": 0.6428571428571429,
+          "recall_pasangan": 0.6923076923076923,
+          "f1_deteksi": 0.7037037037037038,
+          "presisi_deteksi": 0.6785714285714286,
+          "recall_deteksi": 0.7307692307692307,
+          "macro_f1_sentimen": 0.40909090909090906,
+          "akurasi_sentimen": 0.6923076923076923,
+          "akurasi_4_label": 0.8866666666666667,
+          "kappa": 0.6178057553956836,
+          "distribusi_gold": {
+            "tidak_disebut": 124,
+            "negatif": 25,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 122,
+            "negatif": 28
+          }
+        },
+        "fitur_kesehatan": {
+          "confusion_matrix": [
+            [
+              117,
+              1,
+              5,
+              0
+            ],
+            [
+              2,
+              2,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              16,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 27,
+          "n_pred_disebut": 27,
+          "f1_pasangan": 0.6666666666666666,
+          "presisi_pasangan": 0.6666666666666666,
+          "recall_pasangan": 0.6666666666666666,
+          "f1_deteksi": 0.7777777777777778,
+          "presisi_deteksi": 0.7777777777777778,
+          "recall_deteksi": 0.7777777777777778,
+          "macro_f1_sentimen": 0.44017094017094016,
+          "akurasi_sentimen": 0.6666666666666666,
+          "akurasi_4_label": 0.9,
+          "kappa": 0.6726320384111742,
+          "distribusi_gold": {
+            "tidak_disebut": 123,
+            "negatif": 20,
+            "positif": 6,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 123,
+            "negatif": 24,
+            "positif": 3
+          }
+        },
+        "performa": {
+          "confusion_matrix": [
+            [
+              95,
+              0,
+              8,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              39,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 47,
+          "n_pred_disebut": 47,
+          "f1_pasangan": 0.8297872340425532,
+          "presisi_pasangan": 0.8297872340425532,
+          "recall_pasangan": 0.8297872340425532,
+          "f1_deteksi": 0.8297872340425532,
+          "presisi_deteksi": 0.8297872340425532,
+          "recall_deteksi": 0.8297872340425532,
+          "macro_f1_sentimen": 0.9069767441860465,
+          "akurasi_sentimen": 0.8297872340425532,
+          "akurasi_4_label": 0.8933333333333333,
+          "kappa": 0.7521173311299317,
+          "distribusi_gold": {
+            "tidak_disebut": 103,
+            "negatif": 47
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 103,
+            "negatif": 47
+          }
+        },
+        "kemudahan_penggunaan": {
+          "confusion_matrix": [
+            [
+              138,
+              0,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 11,
+          "n_pred_disebut": 1,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.92,
+          "kappa": -0.010101010101008983,
+          "distribusi_gold": {
+            "tidak_disebut": 139,
+            "negatif": 7,
+            "positif": 3,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 149,
+            "negatif": 1
+          }
+        },
+        "pembaruan_aplikasi": {
+          "confusion_matrix": [
+            [
+              104,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              14,
+              0,
+              28,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 43,
+          "n_pred_disebut": 32,
+          "f1_pasangan": 0.7466666666666667,
+          "presisi_pasangan": 0.875,
+          "recall_pasangan": 0.6511627906976745,
+          "f1_deteksi": 0.7733333333333334,
+          "presisi_deteksi": 0.90625,
+          "recall_deteksi": 0.6744186046511628,
+          "macro_f1_sentimen": 0.39436619718309857,
+          "akurasi_sentimen": 0.6511627906976745,
+          "akurasi_4_label": 0.88,
+          "kappa": 0.6834701055099648,
+          "distribusi_gold": {
+            "negatif": 42,
+            "tidak_disebut": 107,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "negatif": 32,
+            "tidak_disebut": 118
+          }
+        },
+        "layanan_pelanggan": {
+          "confusion_matrix": [
+            [
+              146,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 4,
+          "n_pred_disebut": 0,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9733333333333334,
+          "kappa": 0.0,
+          "distribusi_gold": {
+            "tidak_disebut": 146,
+            "negatif": 2,
+            "netral": 1,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 150
+          }
+        },
+        "umum": {
+          "confusion_matrix": [
+            [
+              137,
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 12,
+          "n_pred_disebut": 1,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9133333333333333,
+          "kappa": -0.0077519379844965645,
+          "distribusi_gold": {
+            "tidak_disebut": 138,
+            "positif": 3,
+            "negatif": 9
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 149,
+            "positif": 1
+          }
+        }
+      }
+    },
+    "B1-SVM_lama": {
+      "n_ulasan": 150,
+      "confusion_matrix_labels": [
+        "tidak_disebut",
+        "positif",
+        "negatif",
+        "netral"
+      ],
+      "confusion_matrix_gabungan": [
+        [
+          959,
+          1,
+          24,
+          0
+        ],
+        [
+          12,
+          1,
+          2,
+          0
+        ],
+        [
+          63,
+          0,
+          133,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0
+        ]
+      ],
+      "f1_pasangan": 0.7052631578947367,
+      "presisi_pasangan": 0.8170731707317073,
+      "recall_pasangan": 0.6203703703703703,
+      "f1_deteksi_micro": 0.731578947368421,
+      "f1_deteksi_macro": 0.48816687975736117,
+      "macro_f1_sentimen_rata2": 0.29083757861295995,
+      "ulasan_persis_sama": 0.49333333333333335,
+      "per_aspek": {
+        "akun_login": {
+          "confusion_matrix": [
+            [
+              99,
+              0,
+              5,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              35,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 46,
+          "n_pred_disebut": 41,
+          "f1_pasangan": 0.8045977011494252,
+          "presisi_pasangan": 0.8536585365853658,
+          "recall_pasangan": 0.7608695652173914,
+          "f1_deteksi": 0.8275862068965518,
+          "presisi_deteksi": 0.8780487804878049,
+          "recall_deteksi": 0.782608695652174,
+          "macro_f1_sentimen": 0.2916666666666667,
+          "akurasi_sentimen": 0.7608695652173914,
+          "akurasi_4_label": 0.8933333333333333,
+          "kappa": 0.7435897435897436,
+          "distribusi_gold": {
+            "negatif": 44,
+            "tidak_disebut": 104,
+            "positif": 1,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "negatif": 41,
+            "tidak_disebut": 109
+          }
+        },
+        "registrasi_data": {
+          "confusion_matrix": [
+            [
+              119,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              0,
+              15,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 26,
+          "n_pred_disebut": 21,
+          "f1_pasangan": 0.6382978723404256,
+          "presisi_pasangan": 0.7142857142857143,
+          "recall_pasangan": 0.5769230769230769,
+          "f1_deteksi": 0.6808510638297872,
+          "presisi_deteksi": 0.7619047619047619,
+          "recall_deteksi": 0.6153846153846154,
+          "macro_f1_sentimen": 0.36585365853658536,
+          "akurasi_sentimen": 0.5769230769230769,
+          "akurasi_4_label": 0.8933333333333333,
+          "kappa": 0.5985950827897641,
+          "distribusi_gold": {
+            "tidak_disebut": 124,
+            "negatif": 25,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 129,
+            "negatif": 21
+          }
+        },
+        "fitur_kesehatan": {
+          "confusion_matrix": [
+            [
+              119,
+              0,
+              4,
+              0
+            ],
+            [
+              3,
+              1,
+              2,
+              0
+            ],
+            [
+              5,
+              0,
+              15,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 27,
+          "n_pred_disebut": 23,
+          "f1_pasangan": 0.6399999999999999,
+          "presisi_pasangan": 0.6956521739130435,
+          "recall_pasangan": 0.5925925925925926,
+          "f1_deteksi": 0.76,
+          "presisi_deteksi": 0.8260869565217391,
+          "recall_deteksi": 0.7037037037037037,
+          "macro_f1_sentimen": 0.3583959899749373,
+          "akurasi_sentimen": 0.5925925925925926,
+          "akurasi_4_label": 0.9,
+          "kappa": 0.6502409451266906,
+          "distribusi_gold": {
+            "tidak_disebut": 123,
+            "negatif": 20,
+            "positif": 6,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 127,
+            "negatif": 22,
+            "positif": 1
+          }
+        },
+        "performa": {
+          "confusion_matrix": [
+            [
+              96,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              38,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 47,
+          "n_pred_disebut": 45,
+          "f1_pasangan": 0.8260869565217391,
+          "presisi_pasangan": 0.8444444444444444,
+          "recall_pasangan": 0.8085106382978723,
+          "f1_deteksi": 0.8260869565217391,
+          "presisi_deteksi": 0.8444444444444444,
+          "recall_deteksi": 0.8085106382978723,
+          "macro_f1_sentimen": 0.8941176470588235,
+          "akurasi_sentimen": 0.8085106382978723,
+          "akurasi_4_label": 0.8933333333333333,
+          "kappa": 0.7492163009404388,
+          "distribusi_gold": {
+            "tidak_disebut": 103,
+            "negatif": 47
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 105,
+            "negatif": 45
+          }
+        },
+        "kemudahan_penggunaan": {
+          "confusion_matrix": [
+            [
+              137,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 11,
+          "n_pred_disebut": 2,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9133333333333333,
+          "kappa": -0.018808777429467634,
+          "distribusi_gold": {
+            "tidak_disebut": 139,
+            "negatif": 7,
+            "positif": 3,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 148,
+            "negatif": 2
+          }
+        },
+        "pembaruan_aplikasi": {
+          "confusion_matrix": [
+            [
+              106,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              0,
+              30,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 43,
+          "n_pred_disebut": 31,
+          "f1_pasangan": 0.810810810810811,
+          "presisi_pasangan": 0.967741935483871,
+          "recall_pasangan": 0.6976744186046512,
+          "f1_deteksi": 0.810810810810811,
+          "presisi_deteksi": 0.967741935483871,
+          "recall_deteksi": 0.6976744186046512,
+          "macro_f1_sentimen": 0.41666666666666663,
+          "akurasi_sentimen": 0.6976744186046512,
+          "akurasi_4_label": 0.9066666666666666,
+          "kappa": 0.7519196692262256,
+          "distribusi_gold": {
+            "negatif": 42,
+            "tidak_disebut": 107,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "negatif": 31,
+            "tidak_disebut": 119
+          }
+        },
+        "layanan_pelanggan": {
+          "confusion_matrix": [
+            [
+              146,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 4,
+          "n_pred_disebut": 0,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9733333333333334,
+          "kappa": 0.0,
+          "distribusi_gold": {
+            "tidak_disebut": 146,
+            "negatif": 2,
+            "netral": 1,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 150
+          }
+        },
+        "umum": {
+          "confusion_matrix": [
+            [
+              137,
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 12,
+          "n_pred_disebut": 1,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9133333333333333,
+          "kappa": -0.0077519379844965645,
+          "distribusi_gold": {
+            "tidak_disebut": 138,
+            "positif": 3,
+            "negatif": 9
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 149,
+            "positif": 1
+          }
+        }
+      }
+    },
+    "B1-SVM_baru": {
+      "n_ulasan": 150,
+      "confusion_matrix_labels": [
+        "tidak_disebut",
+        "positif",
+        "negatif",
+        "netral"
+      ],
+      "confusion_matrix_gabungan": [
+        [
+          957,
+          1,
+          26,
+          0
+        ],
+        [
+          11,
+          1,
+          3,
+          0
+        ],
+        [
+          61,
+          0,
+          135,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0
+        ]
+      ],
+      "f1_pasangan": 0.7064935064935065,
+      "presisi_pasangan": 0.8047337278106509,
+      "recall_pasangan": 0.6296296296296297,
+      "f1_deteksi_micro": 0.7376623376623377,
+      "f1_deteksi_macro": 0.4909549144092107,
+      "macro_f1_sentimen_rata2": 0.29169781384819515,
+      "ulasan_persis_sama": 0.52,
+      "per_aspek": {
+        "akun_login": {
+          "confusion_matrix": [
+            [
+              100,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              36,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 46,
+          "n_pred_disebut": 41,
+          "f1_pasangan": 0.8275862068965518,
+          "presisi_pasangan": 0.8780487804878049,
+          "recall_pasangan": 0.782608695652174,
+          "f1_deteksi": 0.8505747126436782,
+          "presisi_deteksi": 0.9024390243902439,
+          "recall_deteksi": 0.8043478260869565,
+          "macro_f1_sentimen": 0.29629629629629634,
+          "akurasi_sentimen": 0.782608695652174,
+          "akurasi_4_label": 0.9066666666666666,
+          "kappa": 0.7756410256410255,
+          "distribusi_gold": {
+            "negatif": 44,
+            "tidak_disebut": 104,
+            "positif": 1,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "negatif": 41,
+            "tidak_disebut": 109
+          }
+        },
+        "registrasi_data": {
+          "confusion_matrix": [
+            [
+              119,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              0,
+              15,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 26,
+          "n_pred_disebut": 21,
+          "f1_pasangan": 0.6382978723404256,
+          "presisi_pasangan": 0.7142857142857143,
+          "recall_pasangan": 0.5769230769230769,
+          "f1_deteksi": 0.6808510638297872,
+          "presisi_deteksi": 0.7619047619047619,
+          "recall_deteksi": 0.6153846153846154,
+          "macro_f1_sentimen": 0.36585365853658536,
+          "akurasi_sentimen": 0.5769230769230769,
+          "akurasi_4_label": 0.8933333333333333,
+          "kappa": 0.5985950827897641,
+          "distribusi_gold": {
+            "tidak_disebut": 124,
+            "negatif": 25,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 129,
+            "negatif": 21
+          }
+        },
+        "fitur_kesehatan": {
+          "confusion_matrix": [
+            [
+              119,
+              0,
+              4,
+              0
+            ],
+            [
+              3,
+              1,
+              2,
+              0
+            ],
+            [
+              5,
+              0,
+              15,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 27,
+          "n_pred_disebut": 23,
+          "f1_pasangan": 0.6399999999999999,
+          "presisi_pasangan": 0.6956521739130435,
+          "recall_pasangan": 0.5925925925925926,
+          "f1_deteksi": 0.76,
+          "presisi_deteksi": 0.8260869565217391,
+          "recall_deteksi": 0.7037037037037037,
+          "macro_f1_sentimen": 0.3583959899749373,
+          "akurasi_sentimen": 0.5925925925925926,
+          "akurasi_4_label": 0.9,
+          "kappa": 0.6502409451266906,
+          "distribusi_gold": {
+            "tidak_disebut": 123,
+            "negatif": 20,
+            "positif": 6,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 127,
+            "negatif": 22,
+            "positif": 1
+          }
+        },
+        "performa": {
+          "confusion_matrix": [
+            [
+              96,
+              0,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              38,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 47,
+          "n_pred_disebut": 45,
+          "f1_pasangan": 0.8260869565217391,
+          "presisi_pasangan": 0.8444444444444444,
+          "recall_pasangan": 0.8085106382978723,
+          "f1_deteksi": 0.8260869565217391,
+          "presisi_deteksi": 0.8444444444444444,
+          "recall_deteksi": 0.8085106382978723,
+          "macro_f1_sentimen": 0.8941176470588235,
+          "akurasi_sentimen": 0.8085106382978723,
+          "akurasi_4_label": 0.8933333333333333,
+          "kappa": 0.7492163009404388,
+          "distribusi_gold": {
+            "tidak_disebut": 103,
+            "negatif": 47
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 105,
+            "negatif": 45
+          }
+        },
+        "kemudahan_penggunaan": {
+          "confusion_matrix": [
+            [
+              137,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 11,
+          "n_pred_disebut": 2,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9133333333333333,
+          "kappa": -0.018808777429467634,
+          "distribusi_gold": {
+            "tidak_disebut": 139,
+            "negatif": 7,
+            "positif": 3,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 148,
+            "negatif": 2
+          }
+        },
+        "pembaruan_aplikasi": {
+          "confusion_matrix": [
+            [
+              103,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              11,
+              0,
+              31,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 43,
+          "n_pred_disebut": 36,
+          "f1_pasangan": 0.7848101265822784,
+          "presisi_pasangan": 0.8611111111111112,
+          "recall_pasangan": 0.7209302325581395,
+          "f1_deteksi": 0.8101265822784809,
+          "presisi_deteksi": 0.8888888888888888,
+          "recall_deteksi": 0.7441860465116279,
+          "macro_f1_sentimen": 0.41891891891891897,
+          "akurasi_sentimen": 0.7209302325581395,
+          "akurasi_4_label": 0.8933333333333333,
+          "kappa": 0.7269624573378839,
+          "distribusi_gold": {
+            "negatif": 42,
+            "tidak_disebut": 107,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "negatif": 36,
+            "tidak_disebut": 114
+          }
+        },
+        "layanan_pelanggan": {
+          "confusion_matrix": [
+            [
+              146,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 4,
+          "n_pred_disebut": 0,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9733333333333334,
+          "kappa": 0.0,
+          "distribusi_gold": {
+            "tidak_disebut": 146,
+            "negatif": 2,
+            "netral": 1,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 150
+          }
+        },
+        "umum": {
+          "confusion_matrix": [
+            [
+              137,
+              1,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 12,
+          "n_pred_disebut": 1,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9133333333333333,
+          "kappa": -0.0077519379844965645,
+          "distribusi_gold": {
+            "tidak_disebut": 138,
+            "positif": 3,
+            "negatif": 9
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 149,
+            "positif": 1
+          }
+        }
+      }
+    },
+    "B1-NB_lama": {
+      "n_ulasan": 150,
+      "confusion_matrix_labels": [
+        "tidak_disebut",
+        "positif",
+        "negatif",
+        "netral"
+      ],
+      "confusion_matrix_gabungan": [
+        [
+          963,
+          0,
+          21,
+          0
+        ],
+        [
+          13,
+          0,
+          2,
+          0
+        ],
+        [
+          87,
+          0,
+          109,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0
+        ]
+      ],
+      "f1_pasangan": 0.6210826210826211,
+      "presisi_pasangan": 0.8074074074074075,
+      "recall_pasangan": 0.5046296296296297,
+      "f1_deteksi_micro": 0.6495726495726496,
+      "f1_deteksi_macro": 0.42721737343586086,
+      "macro_f1_sentimen_rata2": 0.24353807049885481,
+      "ulasan_persis_sama": 0.42,
+      "per_aspek": {
+        "akun_login": {
+          "confusion_matrix": [
+            [
+              97,
+              0,
+              7,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              0,
+              30,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 46,
+          "n_pred_disebut": 38,
+          "f1_pasangan": 0.7142857142857143,
+          "presisi_pasangan": 0.7894736842105263,
+          "recall_pasangan": 0.6521739130434783,
+          "f1_deteksi": 0.7380952380952381,
+          "presisi_deteksi": 0.8157894736842105,
+          "recall_deteksi": 0.6739130434782609,
+          "macro_f1_sentimen": 0.26666666666666666,
+          "akurasi_sentimen": 0.6521739130434783,
+          "akurasi_4_label": 0.8466666666666667,
+          "kappa": 0.6241830065359477,
+          "distribusi_gold": {
+            "negatif": 44,
+            "tidak_disebut": 104,
+            "positif": 1,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "negatif": 38,
+            "tidak_disebut": 112
+          }
+        },
+        "registrasi_data": {
+          "confusion_matrix": [
+            [
+              122,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              0,
+              8,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 26,
+          "n_pred_disebut": 11,
+          "f1_pasangan": 0.43243243243243246,
+          "presisi_pasangan": 0.7272727272727273,
+          "recall_pasangan": 0.3076923076923077,
+          "f1_deteksi": 0.4864864864864865,
+          "presisi_deteksi": 0.8181818181818182,
+          "recall_deteksi": 0.34615384615384615,
+          "macro_f1_sentimen": 0.23529411764705882,
+          "akurasi_sentimen": 0.3076923076923077,
+          "akurasi_4_label": 0.8666666666666667,
+          "kappa": 0.3986770895971138,
+          "distribusi_gold": {
+            "tidak_disebut": 124,
+            "negatif": 25,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 139,
+            "negatif": 11
+          }
+        },
+        "fitur_kesehatan": {
+          "confusion_matrix": [
+            [
+              120,
+              0,
+              3,
+              0
+            ],
+            [
+              4,
+              0,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              16,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 27,
+          "n_pred_disebut": 22,
+          "f1_pasangan": 0.6530612244897959,
+          "presisi_pasangan": 0.7272727272727273,
+          "recall_pasangan": 0.5925925925925926,
+          "f1_deteksi": 0.7755102040816326,
+          "presisi_deteksi": 0.8636363636363636,
+          "recall_deteksi": 0.7037037037037037,
+          "macro_f1_sentimen": 0.2735042735042735,
+          "akurasi_sentimen": 0.5925925925925926,
+          "akurasi_4_label": 0.9066666666666666,
+          "kappa": 0.667511082963901,
+          "distribusi_gold": {
+            "tidak_disebut": 123,
+            "negatif": 20,
+            "positif": 6,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 128,
+            "negatif": 22
+          }
+        },
+        "performa": {
+          "confusion_matrix": [
+            [
+              99,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              0,
+              34,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 47,
+          "n_pred_disebut": 38,
+          "f1_pasangan": 0.8,
+          "presisi_pasangan": 0.8947368421052632,
+          "recall_pasangan": 0.723404255319149,
+          "f1_deteksi": 0.8,
+          "presisi_deteksi": 0.8947368421052632,
+          "recall_deteksi": 0.723404255319149,
+          "macro_f1_sentimen": 0.8395061728395062,
+          "akurasi_sentimen": 0.723404255319149,
+          "akurasi_4_label": 0.8866666666666667,
+          "kappa": 0.722161691000218,
+          "distribusi_gold": {
+            "tidak_disebut": 103,
+            "negatif": 47
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 112,
+            "negatif": 38
+          }
+        },
+        "kemudahan_penggunaan": {
+          "confusion_matrix": [
+            [
+              138,
+              0,
+              1,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 11,
+          "n_pred_disebut": 1,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.92,
+          "kappa": -0.010101010101008983,
+          "distribusi_gold": {
+            "tidak_disebut": 139,
+            "negatif": 7,
+            "positif": 3,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 149,
+            "negatif": 1
+          }
+        },
+        "pembaruan_aplikasi": {
+          "confusion_matrix": [
+            [
+              103,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              21,
+              0,
+              21,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 43,
+          "n_pred_disebut": 25,
+          "f1_pasangan": 0.6176470588235294,
+          "presisi_pasangan": 0.84,
+          "recall_pasangan": 0.4883720930232558,
+          "f1_deteksi": 0.6176470588235294,
+          "presisi_deteksi": 0.84,
+          "recall_deteksi": 0.4883720930232558,
+          "macro_f1_sentimen": 0.3333333333333333,
+          "akurasi_sentimen": 0.4883720930232558,
+          "akurasi_4_label": 0.8266666666666667,
+          "kappa": 0.5170278637770899,
+          "distribusi_gold": {
+            "negatif": 42,
+            "tidak_disebut": 107,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 125,
+            "negatif": 25
+          }
+        },
+        "layanan_pelanggan": {
+          "confusion_matrix": [
+            [
+              146,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 4,
+          "n_pred_disebut": 0,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9733333333333334,
+          "kappa": 0.0,
+          "distribusi_gold": {
+            "tidak_disebut": 146,
+            "negatif": 2,
+            "netral": 1,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 150
+          }
+        },
+        "umum": {
+          "confusion_matrix": [
+            [
+              138,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 12,
+          "n_pred_disebut": 0,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.92,
+          "kappa": 0.0,
+          "distribusi_gold": {
+            "tidak_disebut": 138,
+            "positif": 3,
+            "negatif": 9
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 150
+          }
+        }
+      }
+    },
+    "B1-NB_baru": {
+      "n_ulasan": 150,
+      "confusion_matrix_labels": [
+        "tidak_disebut",
+        "positif",
+        "negatif",
+        "netral"
+      ],
+      "confusion_matrix_gabungan": [
+        [
+          961,
+          0,
+          23,
+          0
+        ],
+        [
+          12,
+          0,
+          3,
+          0
+        ],
+        [
+          84,
+          0,
+          112,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0
+        ]
+      ],
+      "f1_pasangan": 0.627450980392157,
+      "presisi_pasangan": 0.7943262411347518,
+      "recall_pasangan": 0.5185185185185185,
+      "f1_deteksi_micro": 0.661064425770308,
+      "f1_deteksi_macro": 0.43668658252774795,
+      "macro_f1_sentimen_rata2": 0.2491885156084055,
+      "ulasan_persis_sama": 0.4,
+      "per_aspek": {
+        "akun_login": {
+          "confusion_matrix": [
+            [
+              99,
+              0,
+              5,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              16,
+              0,
+              28,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 46,
+          "n_pred_disebut": 34,
+          "f1_pasangan": 0.7,
+          "presisi_pasangan": 0.8235294117647058,
+          "recall_pasangan": 0.6086956521739131,
+          "f1_deteksi": 0.725,
+          "presisi_deteksi": 0.8529411764705882,
+          "recall_deteksi": 0.6304347826086957,
+          "macro_f1_sentimen": 0.2557077625570776,
+          "akurasi_sentimen": 0.6086956521739131,
+          "akurasi_4_label": 0.8466666666666667,
+          "kappa": 0.6140939597315437,
+          "distribusi_gold": {
+            "negatif": 44,
+            "tidak_disebut": 104,
+            "positif": 1,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "negatif": 34,
+            "tidak_disebut": 116
+          }
+        },
+        "registrasi_data": {
+          "confusion_matrix": [
+            [
+              122,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              16,
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 26,
+          "n_pred_disebut": 12,
+          "f1_pasangan": 0.4736842105263157,
+          "presisi_pasangan": 0.75,
+          "recall_pasangan": 0.34615384615384615,
+          "f1_deteksi": 0.5263157894736842,
+          "presisi_deteksi": 0.8333333333333334,
+          "recall_deteksi": 0.38461538461538464,
+          "macro_f1_sentimen": 0.2571428571428572,
+          "akurasi_sentimen": 0.34615384615384615,
+          "akurasi_4_label": 0.8733333333333333,
+          "kappa": 0.4398584905660375,
+          "distribusi_gold": {
+            "tidak_disebut": 124,
+            "negatif": 25,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 138,
+            "negatif": 12
+          }
+        },
+        "fitur_kesehatan": {
+          "confusion_matrix": [
+            [
+              120,
+              0,
+              3,
+              0
+            ],
+            [
+              4,
+              0,
+              2,
+              0
+            ],
+            [
+              4,
+              0,
+              16,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 27,
+          "n_pred_disebut": 22,
+          "f1_pasangan": 0.6530612244897959,
+          "presisi_pasangan": 0.7272727272727273,
+          "recall_pasangan": 0.5925925925925926,
+          "f1_deteksi": 0.7755102040816326,
+          "presisi_deteksi": 0.8636363636363636,
+          "recall_deteksi": 0.7037037037037037,
+          "macro_f1_sentimen": 0.2735042735042735,
+          "akurasi_sentimen": 0.5925925925925926,
+          "akurasi_4_label": 0.9066666666666666,
+          "kappa": 0.667511082963901,
+          "distribusi_gold": {
+            "tidak_disebut": 123,
+            "negatif": 20,
+            "positif": 6,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 128,
+            "negatif": 22
+          }
+        },
+        "performa": {
+          "confusion_matrix": [
+            [
+              99,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              0,
+              34,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 47,
+          "n_pred_disebut": 38,
+          "f1_pasangan": 0.8,
+          "presisi_pasangan": 0.8947368421052632,
+          "recall_pasangan": 0.723404255319149,
+          "f1_deteksi": 0.8,
+          "presisi_deteksi": 0.8947368421052632,
+          "recall_deteksi": 0.723404255319149,
+          "macro_f1_sentimen": 0.8395061728395062,
+          "akurasi_sentimen": 0.723404255319149,
+          "akurasi_4_label": 0.8866666666666667,
+          "kappa": 0.722161691000218,
+          "distribusi_gold": {
+            "tidak_disebut": 103,
+            "negatif": 47
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 112,
+            "negatif": 38
+          }
+        },
+        "kemudahan_penggunaan": {
+          "confusion_matrix": [
+            [
+              139,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 11,
+          "n_pred_disebut": 0,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9266666666666666,
+          "kappa": 0.0,
+          "distribusi_gold": {
+            "tidak_disebut": 139,
+            "negatif": 7,
+            "positif": 3,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 150
+          }
+        },
+        "pembaruan_aplikasi": {
+          "confusion_matrix": [
+            [
+              98,
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              17,
+              0,
+              25,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 43,
+          "n_pred_disebut": 35,
+          "f1_pasangan": 0.6410256410256411,
+          "presisi_pasangan": 0.7142857142857143,
+          "recall_pasangan": 0.5813953488372093,
+          "f1_deteksi": 0.6666666666666666,
+          "presisi_deteksi": 0.7428571428571429,
+          "recall_deteksi": 0.6046511627906976,
+          "macro_f1_sentimen": 0.3676470588235294,
+          "akurasi_sentimen": 0.5813953488372093,
+          "akurasi_4_label": 0.82,
+          "kappa": 0.5358166189111746,
+          "distribusi_gold": {
+            "negatif": 42,
+            "tidak_disebut": 107,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 115,
+            "negatif": 35
+          }
+        },
+        "layanan_pelanggan": {
+          "confusion_matrix": [
+            [
+              146,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 4,
+          "n_pred_disebut": 0,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.9733333333333334,
+          "kappa": 0.0,
+          "distribusi_gold": {
+            "tidak_disebut": 146,
+            "negatif": 2,
+            "netral": 1,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 150
+          }
+        },
+        "umum": {
+          "confusion_matrix": [
+            [
+              138,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 12,
+          "n_pred_disebut": 0,
+          "f1_pasangan": 0.0,
+          "presisi_pasangan": 0.0,
+          "recall_pasangan": 0.0,
+          "f1_deteksi": 0.0,
+          "presisi_deteksi": 0.0,
+          "recall_deteksi": 0.0,
+          "macro_f1_sentimen": 0.0,
+          "akurasi_sentimen": 0.0,
+          "akurasi_4_label": 0.92,
+          "kappa": 0.0,
+          "distribusi_gold": {
+            "tidak_disebut": 138,
+            "positif": 3,
+            "negatif": 9
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 150
+          }
+        }
+      }
+    },
+    "B3-Gemini": {
+      "n_ulasan": 150,
+      "confusion_matrix_labels": [
+        "tidak_disebut",
+        "positif",
+        "negatif",
+        "netral"
+      ],
+      "confusion_matrix_gabungan": [
+        [
+          946,
+          7,
+          29,
+          2
+        ],
+        [
+          5,
+          10,
+          0,
+          0
+        ],
+        [
+          15,
+          2,
+          176,
+          3
+        ],
+        [
+          1,
+          0,
+          1,
+          3
+        ]
+      ],
+      "f1_pasangan": 0.8418708240534521,
+      "presisi_pasangan": 0.8111587982832618,
+      "recall_pasangan": 0.875,
+      "f1_deteksi_micro": 0.8685968819599108,
+      "f1_deteksi_macro": 0.8155815346451141,
+      "macro_f1_sentimen_rata2": 0.76474229630839,
+      "ulasan_persis_sama": 0.6733333333333333,
+      "per_aspek": {
+        "akun_login": {
+          "confusion_matrix": [
+            [
+              100,
+              0,
+              4,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              43,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 46,
+          "n_pred_disebut": 48,
+          "f1_pasangan": 0.9148936170212766,
+          "presisi_pasangan": 0.8958333333333334,
+          "recall_pasangan": 0.9347826086956522,
+          "f1_deteksi": 0.9361702127659574,
+          "presisi_deteksi": 0.9166666666666666,
+          "recall_deteksi": 0.9565217391304348,
+          "macro_f1_sentimen": 0.32575757575757575,
+          "akurasi_sentimen": 0.9347826086956522,
+          "akurasi_4_label": 0.9533333333333334,
+          "kappa": 0.892638036809816,
+          "distribusi_gold": {
+            "negatif": 44,
+            "tidak_disebut": 104,
+            "positif": 1,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "negatif": 48,
+            "tidak_disebut": 102
+          }
+        },
+        "registrasi_data": {
+          "confusion_matrix": [
+            [
+              118,
+              1,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              21,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "n_gold_disebut": 26,
+          "n_pred_disebut": 28,
+          "f1_pasangan": 0.8148148148148148,
+          "presisi_pasangan": 0.7857142857142857,
+          "recall_pasangan": 0.8461538461538461,
+          "f1_deteksi": 0.8148148148148148,
+          "presisi_deteksi": 0.7857142857142857,
+          "recall_deteksi": 0.8461538461538461,
+          "macro_f1_sentimen": 0.9565217391304348,
+          "akurasi_sentimen": 0.8461538461538461,
+          "akurasi_4_label": 0.9333333333333333,
+          "kappa": 0.776818925755096,
+          "distribusi_gold": {
+            "tidak_disebut": 124,
+            "negatif": 25,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 122,
+            "negatif": 26,
+            "positif": 1,
+            "netral": 1
+          }
+        },
+        "fitur_kesehatan": {
+          "confusion_matrix": [
+            [
+              116,
+              1,
+              5,
+              1
+            ],
+            [
+              1,
+              5,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              18,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "n_gold_disebut": 27,
+          "n_pred_disebut": 32,
+          "f1_pasangan": 0.8135593220338982,
+          "presisi_pasangan": 0.75,
+          "recall_pasangan": 0.8888888888888888,
+          "f1_deteksi": 0.847457627118644,
+          "presisi_deteksi": 0.78125,
+          "recall_deteksi": 0.9259259259259259,
+          "macro_f1_sentimen": 0.8410419989367357,
+          "akurasi_sentimen": 0.8888888888888888,
+          "akurasi_4_label": 0.9333333333333333,
+          "kappa": 0.7996527314010953,
+          "distribusi_gold": {
+            "tidak_disebut": 123,
+            "negatif": 20,
+            "positif": 6,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 118,
+            "negatif": 23,
+            "positif": 6,
+            "netral": 3
+          }
+        },
+        "performa": {
+          "confusion_matrix": [
+            [
+              99,
+              1,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              41,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 47,
+          "n_pred_disebut": 45,
+          "f1_pasangan": 0.891304347826087,
+          "presisi_pasangan": 0.9111111111111111,
+          "recall_pasangan": 0.8723404255319149,
+          "f1_deteksi": 0.891304347826087,
+          "presisi_deteksi": 0.9111111111111111,
+          "recall_deteksi": 0.8723404255319149,
+          "macro_f1_sentimen": 0.9318181818181819,
+          "akurasi_sentimen": 0.8723404255319149,
+          "akurasi_4_label": 0.9333333333333333,
+          "kappa": 0.8440262035977956,
+          "distribusi_gold": {
+            "tidak_disebut": 103,
+            "negatif": 47
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 105,
+            "negatif": 44,
+            "positif": 1
+          }
+        },
+        "kemudahan_penggunaan": {
+          "confusion_matrix": [
+            [
+              133,
+              1,
+              5,
+              0
+            ],
+            [
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              5,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 11,
+          "n_pred_disebut": 12,
+          "f1_pasangan": 0.5217391304347826,
+          "presisi_pasangan": 0.5,
+          "recall_pasangan": 0.5454545454545454,
+          "f1_deteksi": 0.5217391304347826,
+          "presisi_deteksi": 0.5,
+          "recall_deteksi": 0.5454545454545454,
+          "macro_f1_sentimen": 0.4444444444444444,
+          "akurasi_sentimen": 0.5454545454545454,
+          "akurasi_4_label": 0.9266666666666666,
+          "kappa": 0.4910549043800123,
+          "distribusi_gold": {
+            "tidak_disebut": 139,
+            "negatif": 7,
+            "positif": 3,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 138,
+            "negatif": 10,
+            "positif": 2
+          }
+        },
+        "pembaruan_aplikasi": {
+          "confusion_matrix": [
+            [
+              104,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              37,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 43,
+          "n_pred_disebut": 45,
+          "f1_pasangan": 0.8636363636363636,
+          "presisi_pasangan": 0.8444444444444444,
+          "recall_pasangan": 0.8837209302325582,
+          "f1_deteksi": 0.9545454545454545,
+          "presisi_deteksi": 0.9333333333333333,
+          "recall_deteksi": 0.9767441860465116,
+          "macro_f1_sentimen": 0.7183544303797469,
+          "akurasi_sentimen": 0.8837209302325582,
+          "akurasi_4_label": 0.9466666666666667,
+          "kappa": 0.8747651847213525,
+          "distribusi_gold": {
+            "negatif": 42,
+            "tidak_disebut": 107,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "negatif": 40,
+            "tidak_disebut": 105,
+            "positif": 3,
+            "netral": 2
+          }
+        },
+        "layanan_pelanggan": {
+          "confusion_matrix": [
+            [
+              144,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "n_gold_disebut": 4,
+          "n_pred_disebut": 6,
+          "f1_pasangan": 0.8,
+          "presisi_pasangan": 0.6666666666666666,
+          "recall_pasangan": 1.0,
+          "f1_deteksi": 0.8,
+          "presisi_deteksi": 0.6666666666666666,
+          "recall_deteksi": 1.0,
+          "macro_f1_sentimen": 1.0,
+          "akurasi_sentimen": 1.0,
+          "akurasi_4_label": 0.9866666666666667,
+          "kappa": 0.7953615279672581,
+          "distribusi_gold": {
+            "tidak_disebut": 146,
+            "negatif": 2,
+            "netral": 1,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 144,
+            "negatif": 4,
+            "netral": 1,
+            "positif": 1
+          }
+        },
+        "umum": {
+          "confusion_matrix": [
+            [
+              132,
+              3,
+              2,
+              1
+            ],
+            [
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 12,
+          "n_pred_disebut": 17,
+          "f1_pasangan": 0.7586206896551724,
+          "presisi_pasangan": 0.6470588235294118,
+          "recall_pasangan": 0.9166666666666666,
+          "f1_deteksi": 0.7586206896551724,
+          "presisi_deteksi": 0.6470588235294118,
+          "recall_deteksi": 0.9166666666666666,
+          "macro_f1_sentimen": 0.9,
+          "akurasi_sentimen": 0.9166666666666666,
+          "akurasi_4_label": 0.9533333333333334,
+          "kappa": 0.7395833333333336,
+          "distribusi_gold": {
+            "tidak_disebut": 138,
+            "positif": 3,
+            "negatif": 9
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 133,
+            "netral": 1,
+            "positif": 5,
+            "negatif": 11
+          }
+        }
+      }
+    },
+    "B3-Qwen": {
+      "n_ulasan": 150,
+      "confusion_matrix_labels": [
+        "tidak_disebut",
+        "positif",
+        "negatif",
+        "netral"
+      ],
+      "confusion_matrix_gabungan": [
+        [
+          918,
+          5,
+          56,
+          5
+        ],
+        [
+          3,
+          12,
+          0,
+          0
+        ],
+        [
+          31,
+          4,
+          158,
+          3
+        ],
+        [
+          0,
+          0,
+          3,
+          2
+        ]
+      ],
+      "f1_pasangan": 0.7413793103448276,
+      "presisi_pasangan": 0.6935483870967742,
+      "recall_pasangan": 0.7962962962962963,
+      "f1_deteksi_micro": 0.7844827586206897,
+      "f1_deteksi_macro": 0.704931745726043,
+      "macro_f1_sentimen_rata2": 0.663589481934059,
+      "ulasan_persis_sama": 0.52,
+      "per_aspek": {
+        "akun_login": {
+          "confusion_matrix": [
+            [
+              97,
+              0,
+              7,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              39,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 46,
+          "n_pred_disebut": 48,
+          "f1_pasangan": 0.8297872340425533,
+          "presisi_pasangan": 0.8125,
+          "recall_pasangan": 0.8478260869565217,
+          "f1_deteksi": 0.8723404255319149,
+          "presisi_deteksi": 0.8541666666666666,
+          "recall_deteksi": 0.8913043478260869,
+          "macro_f1_sentimen": 0.3095238095238095,
+          "akurasi_sentimen": 0.8478260869565217,
+          "akurasi_4_label": 0.9066666666666666,
+          "kappa": 0.7862160236180392,
+          "distribusi_gold": {
+            "negatif": 44,
+            "tidak_disebut": 104,
+            "positif": 1,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "negatif": 47,
+            "tidak_disebut": 102,
+            "netral": 1
+          }
+        },
+        "registrasi_data": {
+          "confusion_matrix": [
+            [
+              115,
+              0,
+              8,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              21,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 26,
+          "n_pred_disebut": 31,
+          "f1_pasangan": 0.7368421052631579,
+          "presisi_pasangan": 0.6774193548387096,
+          "recall_pasangan": 0.8076923076923077,
+          "f1_deteksi": 0.7719298245614036,
+          "presisi_deteksi": 0.7096774193548387,
+          "recall_deteksi": 0.8461538461538461,
+          "macro_f1_sentimen": 0.4468085106382979,
+          "akurasi_sentimen": 0.8076923076923077,
+          "akurasi_4_label": 0.9066666666666666,
+          "kappa": 0.6996996996996995,
+          "distribusi_gold": {
+            "tidak_disebut": 124,
+            "negatif": 25,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 119,
+            "negatif": 30,
+            "netral": 1
+          }
+        },
+        "fitur_kesehatan": {
+          "confusion_matrix": [
+            [
+              114,
+              0,
+              8,
+              1
+            ],
+            [
+              2,
+              4,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              17,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "n_gold_disebut": 27,
+          "n_pred_disebut": 33,
+          "f1_pasangan": 0.7333333333333333,
+          "presisi_pasangan": 0.6666666666666666,
+          "recall_pasangan": 0.8148148148148148,
+          "f1_deteksi": 0.7999999999999999,
+          "presisi_deteksi": 0.7272727272727273,
+          "recall_deteksi": 0.8888888888888888,
+          "macro_f1_sentimen": 0.7709527709527709,
+          "akurasi_sentimen": 0.8148148148148148,
+          "akurasi_4_label": 0.9066666666666666,
+          "kappa": 0.7228088701161561,
+          "distribusi_gold": {
+            "tidak_disebut": 123,
+            "negatif": 20,
+            "positif": 6,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 117,
+            "negatif": 25,
+            "positif": 5,
+            "netral": 3
+          }
+        },
+        "performa": {
+          "confusion_matrix": [
+            [
+              92,
+              2,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              12,
+              0,
+              35,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 47,
+          "n_pred_disebut": 46,
+          "f1_pasangan": 0.7526881720430109,
+          "presisi_pasangan": 0.7608695652173914,
+          "recall_pasangan": 0.7446808510638298,
+          "f1_deteksi": 0.7526881720430109,
+          "presisi_deteksi": 0.7608695652173914,
+          "recall_deteksi": 0.7446808510638298,
+          "macro_f1_sentimen": 0.8536585365853657,
+          "akurasi_sentimen": 0.7446808510638298,
+          "akurasi_4_label": 0.8466666666666667,
+          "kappa": 0.6450617283950618,
+          "distribusi_gold": {
+            "tidak_disebut": 103,
+            "negatif": 47
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 104,
+            "negatif": 44,
+            "positif": 2
+          }
+        },
+        "kemudahan_penggunaan": {
+          "confusion_matrix": [
+            [
+              133,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              3,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1
+            ]
+          ],
+          "n_gold_disebut": 11,
+          "n_pred_disebut": 14,
+          "f1_pasangan": 0.64,
+          "presisi_pasangan": 0.5714285714285714,
+          "recall_pasangan": 0.7272727272727273,
+          "f1_deteksi": 0.64,
+          "presisi_deteksi": 0.5714285714285714,
+          "recall_deteksi": 0.7272727272727273,
+          "macro_f1_sentimen": 0.9090909090909092,
+          "akurasi_sentimen": 0.7272727272727273,
+          "akurasi_4_label": 0.94,
+          "kappa": 0.61734693877551,
+          "distribusi_gold": {
+            "tidak_disebut": 139,
+            "negatif": 7,
+            "positif": 3,
+            "netral": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 136,
+            "negatif": 8,
+            "positif": 3,
+            "netral": 3
+          }
+        },
+        "pembaruan_aplikasi": {
+          "confusion_matrix": [
+            [
+              106,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              3,
+              36,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 43,
+          "n_pred_disebut": 42,
+          "f1_pasangan": 0.8705882352941177,
+          "presisi_pasangan": 0.8809523809523809,
+          "recall_pasangan": 0.8604651162790697,
+          "f1_deteksi": 0.9647058823529412,
+          "presisi_deteksi": 0.9761904761904762,
+          "recall_deteksi": 0.9534883720930233,
+          "macro_f1_sentimen": 0.6615384615384615,
+          "akurasi_sentimen": 0.8604651162790697,
+          "akurasi_4_label": 0.9533333333333334,
+          "kappa": 0.8881312593223951,
+          "distribusi_gold": {
+            "negatif": 42,
+            "tidak_disebut": 107,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "negatif": 37,
+            "tidak_disebut": 108,
+            "positif": 4,
+            "netral": 1
+          }
+        },
+        "layanan_pelanggan": {
+          "confusion_matrix": [
+            [
+              136,
+              0,
+              9,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ]
+          ],
+          "n_gold_disebut": 4,
+          "n_pred_disebut": 13,
+          "f1_pasangan": 0.23529411764705882,
+          "presisi_pasangan": 0.15384615384615385,
+          "recall_pasangan": 0.5,
+          "f1_deteksi": 0.3529411764705882,
+          "presisi_deteksi": 0.23076923076923078,
+          "recall_deteksi": 0.75,
+          "macro_f1_sentimen": 0.5,
+          "akurasi_sentimen": 0.5,
+          "akurasi_4_label": 0.92,
+          "kappa": 0.2724333063864193,
+          "distribusi_gold": {
+            "tidak_disebut": 146,
+            "negatif": 2,
+            "netral": 1,
+            "positif": 1
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 137,
+            "negatif": 11,
+            "netral": 1,
+            "positif": 1
+          }
+        },
+        "umum": {
+          "confusion_matrix": [
+            [
+              125,
+              3,
+              10,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "n_gold_disebut": 12,
+          "n_pred_disebut": 21,
+          "f1_pasangan": 0.4848484848484849,
+          "presisi_pasangan": 0.38095238095238093,
+          "recall_pasangan": 0.6666666666666666,
+          "f1_deteksi": 0.4848484848484849,
+          "presisi_deteksi": 0.38095238095238093,
+          "recall_deteksi": 0.6666666666666666,
+          "macro_f1_sentimen": 0.8571428571428572,
+          "akurasi_sentimen": 0.6666666666666666,
+          "akurasi_4_label": 0.8866666666666667,
+          "kappa": 0.43894389438943904,
+          "distribusi_gold": {
+            "tidak_disebut": 138,
+            "positif": 3,
+            "negatif": 9
+          },
+          "distribusi_pred": {
+            "tidak_disebut": 129,
+            "negatif": 15,
+            "positif": 6
+          }
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "model_teratas": "B3-Gemini",
+    "f1_pasangan": {
+      "B1-LR_lama": 0.7272727272727273,
+      "B1-LR_baru": 0.696969696969697,
+      "B1-SVM_lama": 0.7052631578947367,
+      "B1-SVM_baru": 0.7064935064935065,
+      "B1-NB_lama": 0.6210826210826211,
+      "B1-NB_baru": 0.627450980392157,
+      "B3-Gemini": 0.8418708240534521,
+      "B3-Qwen": 0.7413793103448276
+    },
+    "pembanding": {
+      "B1-LR_lama": {
+        "selisih": 0.11459809678072486,
+        "ci95": [
+          0.05251130607092058,
+          0.17364165129805642
+        ],
+        "nyata": true
+      },
+      "B1-LR_baru": {
+        "selisih": 0.14490112708375513,
+        "ci95": [
+          0.07920521446593787,
+          0.20546410010742389
+        ],
+        "nyata": true
+      },
+      "B1-SVM_lama": {
+        "selisih": 0.13660766615871545,
+        "ci95": [
+          0.0732899940286399,
+          0.1927512165870986
+        ],
+        "nyata": true
+      },
+      "B1-SVM_baru": {
+        "selisih": 0.13537731755994564,
+        "ci95": [
+          0.07354788069073781,
+          0.1940158177091975
+        ],
+        "nyata": true
+      },
+      "B1-NB_lama": {
+        "selisih": 0.22078820297083102,
+        "ci95": [
+          0.15139826422372227,
+          0.2919983416252072
+        ],
+        "nyata": true
+      },
+      "B1-NB_baru": {
+        "selisih": 0.21441984366129518,
+        "ci95": [
+          0.14640434192673002,
+          0.2840707325875135
+        ],
+        "nyata": true
+      },
+      "B3-Qwen": {
+        "selisih": 0.10049151370862452,
+        "ci95": [
+          0.045070364852896616,
+          0.14946355900850916
+        ],
+        "nyata": true
+      }
+    },
+    "n_bootstrap": 1000,
+    "seed": 42
+  }
+}
