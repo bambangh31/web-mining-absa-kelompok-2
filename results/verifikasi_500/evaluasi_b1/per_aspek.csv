@@ -1,0 +1,65 @@
+﻿Aspek,Model,Jumlah disebut (acuan),F1 pasangan,F1 deteksi,Macro-F1 sentimen,Akurasi 4 label,Kappa
+Akun Login,B1-LR_lama,46,0.818,0.841,0.296,0.900,0.761
+Akun Login,B1-LR_baru,46,0.778,0.800,0.292,0.873,0.701
+Akun Login,B1-SVM_lama,46,0.805,0.828,0.292,0.893,0.744
+Akun Login,B1-SVM_baru,46,0.828,0.851,0.296,0.907,0.776
+Akun Login,B1-NB_lama,46,0.714,0.738,0.267,0.847,0.624
+Akun Login,B1-NB_baru,46,0.700,0.725,0.256,0.847,0.614
+Akun Login,B3-Gemini,46,0.915,0.936,0.326,0.953,0.893
+Akun Login,B3-Qwen,46,0.830,0.872,0.310,0.907,0.786
+Registrasi Data,B1-LR_lama,26,0.694,0.735,0.395,0.907,0.660
+Registrasi Data,B1-LR_baru,26,0.667,0.704,0.409,0.887,0.618
+Registrasi Data,B1-SVM_lama,26,0.638,0.681,0.366,0.893,0.599
+Registrasi Data,B1-SVM_baru,26,0.638,0.681,0.366,0.893,0.599
+Registrasi Data,B1-NB_lama,26,0.432,0.486,0.235,0.867,0.399
+Registrasi Data,B1-NB_baru,26,0.474,0.526,0.257,0.873,0.440
+Registrasi Data,B3-Gemini,26,0.815,0.815,0.957,0.933,0.777
+Registrasi Data,B3-Qwen,26,0.737,0.772,0.447,0.907,0.700
+Fitur Kesehatan,B1-LR_lama,27,0.692,0.808,0.440,0.913,0.708
+Fitur Kesehatan,B1-LR_baru,27,0.667,0.778,0.440,0.900,0.673
+Fitur Kesehatan,B1-SVM_lama,27,0.640,0.760,0.358,0.900,0.650
+Fitur Kesehatan,B1-SVM_baru,27,0.640,0.760,0.358,0.900,0.650
+Fitur Kesehatan,B1-NB_lama,27,0.653,0.776,0.274,0.907,0.668
+Fitur Kesehatan,B1-NB_baru,27,0.653,0.776,0.274,0.907,0.668
+Fitur Kesehatan,B3-Gemini,27,0.814,0.847,0.841,0.933,0.800
+Fitur Kesehatan,B3-Qwen,27,0.733,0.800,0.771,0.907,0.723
+Performa,B1-LR_lama,47,0.839,0.839,0.907,0.900,0.766
+Performa,B1-LR_baru,47,0.830,0.830,0.907,0.893,0.752
+Performa,B1-SVM_lama,47,0.826,0.826,0.894,0.893,0.749
+Performa,B1-SVM_baru,47,0.826,0.826,0.894,0.893,0.749
+Performa,B1-NB_lama,47,0.800,0.800,0.840,0.887,0.722
+Performa,B1-NB_baru,47,0.800,0.800,0.840,0.887,0.722
+Performa,B3-Gemini,47,0.891,0.891,0.932,0.933,0.844
+Performa,B3-Qwen,47,0.753,0.753,0.854,0.847,0.645
+Kemudahan Penggunaan,B1-LR_lama,11,0.000,0.000,0.000,0.913,-0.019
+Kemudahan Penggunaan,B1-LR_baru,11,0.000,0.000,0.000,0.920,-0.010
+Kemudahan Penggunaan,B1-SVM_lama,11,0.000,0.000,0.000,0.913,-0.019
+Kemudahan Penggunaan,B1-SVM_baru,11,0.000,0.000,0.000,0.913,-0.019
+Kemudahan Penggunaan,B1-NB_lama,11,0.000,0.000,0.000,0.920,-0.010
+Kemudahan Penggunaan,B1-NB_baru,11,0.000,0.000,0.000,0.927,0.000
+Kemudahan Penggunaan,B3-Gemini,11,0.522,0.522,0.444,0.927,0.491
+Kemudahan Penggunaan,B3-Qwen,11,0.640,0.640,0.909,0.940,0.617
+Pembaruan Aplikasi,B1-LR_lama,43,0.822,0.822,0.417,0.913,0.768
+Pembaruan Aplikasi,B1-LR_baru,43,0.747,0.773,0.394,0.880,0.683
+Pembaruan Aplikasi,B1-SVM_lama,43,0.811,0.811,0.417,0.907,0.752
+Pembaruan Aplikasi,B1-SVM_baru,43,0.785,0.810,0.419,0.893,0.727
+Pembaruan Aplikasi,B1-NB_lama,43,0.618,0.618,0.333,0.827,0.517
+Pembaruan Aplikasi,B1-NB_baru,43,0.641,0.667,0.368,0.820,0.536
+Pembaruan Aplikasi,B3-Gemini,43,0.864,0.955,0.718,0.947,0.875
+Pembaruan Aplikasi,B3-Qwen,43,0.871,0.965,0.662,0.953,0.888
+Layanan Pelanggan,B1-LR_lama,4,0.000,0.000,0.000,0.973,0.000
+Layanan Pelanggan,B1-LR_baru,4,0.000,0.000,0.000,0.973,0.000
+Layanan Pelanggan,B1-SVM_lama,4,0.000,0.000,0.000,0.973,0.000
+Layanan Pelanggan,B1-SVM_baru,4,0.000,0.000,0.000,0.973,0.000
+Layanan Pelanggan,B1-NB_lama,4,0.000,0.000,0.000,0.973,0.000
+Layanan Pelanggan,B1-NB_baru,4,0.000,0.000,0.000,0.973,0.000
+Layanan Pelanggan,B3-Gemini,4,0.800,0.800,1.000,0.987,0.795
+Layanan Pelanggan,B3-Qwen,4,0.235,0.353,0.500,0.920,0.272
+Umum,B1-LR_lama,12,0.000,0.000,0.000,0.913,-0.008
+Umum,B1-LR_baru,12,0.000,0.000,0.000,0.913,-0.008
+Umum,B1-SVM_lama,12,0.000,0.000,0.000,0.913,-0.008
+Umum,B1-SVM_baru,12,0.000,0.000,0.000,0.913,-0.008
+Umum,B1-NB_lama,12,0.000,0.000,0.000,0.920,0.000
+Umum,B1-NB_baru,12,0.000,0.000,0.000,0.920,0.000
+Umum,B3-Gemini,12,0.759,0.759,0.900,0.953,0.740
+Umum,B3-Qwen,12,0.485,0.485,0.857,0.887,0.439

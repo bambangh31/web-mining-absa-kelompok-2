@@ -193,3 +193,19 @@ Tidak ada perubahan label setelah melihat skor. [Audit lengkap](../../results/qw
 Laporan Week 12/13 serta confusion matrix delapan model telah diperbarui.
 Seluruh model kini memiliki hasil; 375 label latih/validasi, sisa rencana
 150 ulasan uji, anotator kedua, dan waktu verifikasi masih perlu dilengkapi.
+
+## Verifikasi 500 ulasan lengkap (8 Desember 2026)
+
+Keempat anggota memverifikasi 125 ulasan latih/validasi masing-masing, sehingga
+seluruh 500 label di `data/annotations/verified.csv` kini diperiksa manusia
+(sebelumnya 125). Sel dikoreksi 2,4%, ulasan diterima utuh 83,8%, 52,8 detik
+per ulasan (tiga pemeriksa; Jap tidak mencatat waktu). Rincian per pemeriksa,
+hasil B1 yang dilatih ulang, dan langkah yang tersisa ada di
+[results/verifikasi_500](../../results/verifikasi_500/README.md).
+
+- B1-LR/SVM/NB dilatih ulang di laptop: F1 pasangan uji 0,697; 0,706; 0,627
+  (sebelumnya 0,727; 0,705; 0,621). Penurunan B1-LR tercatat apa adanya.
+- B4, B2, dan B2-L belum dilatih ulang; membutuhkan Colab setelah PR digabung
+  dan `SOURCE_COMMIT` notebook diperbarui. Hasil lama tetap di `colab_v1`.
+- Label uji tetap satu anotator (150 ulasan). `method-decisions.md` belum
+  disesuaikan dengan keputusan satu anotator.
