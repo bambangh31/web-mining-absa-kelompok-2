@@ -205,7 +205,10 @@ hasil B1 yang dilatih ulang, dan langkah yang tersisa ada di
 
 - B1-LR/SVM/NB dilatih ulang di laptop: F1 pasangan uji 0,697; 0,706; 0,627
   (sebelumnya 0,727; 0,705; 0,621). Penurunan B1-LR tercatat apa adanya.
-- B4, B2, dan B2-L belum dilatih ulang; membutuhkan Colab setelah PR digabung
-  dan `SOURCE_COMMIT` notebook diperbarui. Hasil lama tetap di `colab_v1`.
+- B4, B2, dan B2-L dilatih ulang di Colab T4 (commit `ce26de6`): F1 pasangan
+  uji B4 0,433 ± 0,042, B2 0,790 ± 0,012 (tiga seed), B2-L 0,809 (hanya seed
+  42). Seed 43 dan 44 B2-L belum ada karena unit komputasi Colab habis. Gemini
+  (0,842) tetap tertinggi. Hasil lama tetap di `colab_v1`; hasil baru di
+  `colab_v2`.
 - Label uji tetap satu anotator (150 ulasan). `method-decisions.md` belum
   disesuaikan dengan keputusan satu anotator.
