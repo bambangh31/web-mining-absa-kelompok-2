@@ -75,7 +75,7 @@ label latih. Hasil lama tetap di `colab_v1/`; hasil baru di `colab_v2/`:
 - `results/bilstm/colab_v2/` (B4, seed 42/43/44; cakupan fastText 94,1%, sama
   dengan sebelumnya)
 - `results/indobert/colab_v2/` (B2, seed 42/43/44)
-- `results/indobert_large/colab_v2/` (B2-L, **hanya seed 42 dan 43**; seed 44 belum ada)
+- `results/indobert_large/colab_v2/` (B2-L, seed 42/43/44)
 
 F1 pasangan pada 150 ulasan uji manual yang sama:
 
@@ -86,7 +86,7 @@ F1 pasangan pada 150 ulasan uji manual yang sama:
 | B1-NB (seed 42) | 0,621 | 0,627 |
 | B4 BiLSTM, rata-rata 3 seed | 0,373 ± 0,016 | 0,433 ± 0,042 (0,392; 0,475; 0,433) |
 | B2 IndoBERT base, rata-rata 3 seed | 0,775 ± 0,013 | 0,790 ± 0,012 (0,795; 0,800; 0,777) |
-| B2-L IndoBERT large, rata-rata **2 seed** (42, 43) | 0,765 ± 0,020 (3 seed) | 0,789 ± 0,028 (0,809; 0,768) |
+| B2-L IndoBERT large, rata-rata 3 seed | 0,765 ± 0,020 | 0,782 ± 0,023 (0,809; 0,768; 0,770) |
 | B3-Gemini (tanpa pelatihan) | 0,842 | 0,842 |
 | B3-Qwen (tanpa pelatihan) | 0,741 | 0,741 |
 
@@ -105,12 +105,13 @@ Pembacaan yang aman dari angka ini:
   dan B1-SVM/NB hampir tidak berubah. Ini satu eksperimen per kondisi; tidak
   diuji apakah kenaikan B2 (0,775 menjadi 0,790) melebihi variasi antar seed,
   yang sendiri sekitar 0,012.
-- B2-L hanya punya dua seed (42 dan 43), jadi rata-rata 0,789 dan simpangan
-  baku 0,028 dari dua nilai tidak sebanding dengan rata-rata tiga seed pada
-  hasil lama. Kedua seed berbeda 0,041, lebih besar daripada variasi antar seed
-  B2 (sekitar 0,012). Selisih B2-L seed 42 dengan Gemini tidak nyata
-  ([-0,011; 0,081]), tetapi seed 43 nyata ([0,026; 0,125]); jadi klaim
-  "B2-L setara Gemini" tidak didukung oleh dua seed ini.
+- B2-L naik dari 0,765 ke 0,782 (rata-rata tiga seed), selisih 0,017 yang
+  lebih kecil daripada simpangan baku kedua kondisi (0,020 dan 0,023); tidak
+  diuji apakah selisih itu melebihi variasi antar seed. Seed 42 (0,809) lebih
+  tinggi daripada dua seed lain (0,768 dan 0,770). Selisih dengan Gemini tidak
+  nyata untuk seed 42 ([-0,011; 0,081]) tetapi nyata untuk seed 43 ([0,026;
+  0,125]) dan seed 44 ([0,028; 0,122]); karena itu klaim "B2-L setara Gemini"
+  tidak didukung oleh tiga seed ini.
 - B4 bervariasi besar antar seed (0,392 sampai 0,475). Skor rata-ratanya masih
   jauh di bawah model lain.
 
@@ -125,19 +126,16 @@ setelah selesai. Perintah pelatihan dan argumennya sama. Evaluasi
 yang diunduh, bukan di Colab. Hash `.tar.gz` yang diunduh dicocokkan dengan
 hash yang dicetak di Colab sebelum dipakai.
 
-### B2-L: seed 44 belum ada
+### B2-L: asal ketiga seed
 
 Sesi Colab pertama kehabisan unit komputasi (0,18 unit tersisa) setelah seed
-42; seed 43 yang berjalan saat itu dihentikan. Seed 43 dijalankan di sesi Colab
-kedua pada akun lain dengan commit dan hash masukan yang sama
-(`manifest_seed43.json`; hanya `started_utc` yang berbeda), selesai dalam 492
-detik. Seed 44 sedang berjalan ketika runtime Colab terputus ("Runtime
-disconnected"), dan tidak ada hasilnya. Hanya seed 42 dan 43 yang tersimpan.
-
-Untuk melengkapi: jalankan `notebooks/04_indobert_large_colab.ipynb` dengan
-`SEEDS = [44]` di sesi Colab dengan kuota GPU yang cukup, simpan ke folder yang
-sama (`colab_v2`), lalu hitung ulang evaluasi. Alternatifnya laporkan B2-L
-dengan dua seed dan nyatakan batasnya.
+42; seed 43 yang berjalan saat itu dihentikan. Seed 43 dan 44 dijalankan di
+sesi Colab kedua (T4, 492 detik untuk seed 43) pada commit dan hash masukan yang
+sama dengan seed 42 (`manifest_seed43.json`; hanya `started_utc` yang berbeda).
+Koneksi Colab MCP terputus saat seed 44 berjalan. Seed 44 tetap selesai di VM
+dan arsipnya (`hasil_indobert_large_seed43_44.tar.gz`) diunduh ulang sesudahnya;
+hash arsip cocok dengan yang dicetak di Colab dan prediksi seed 43 di arsip itu
+identik byte demi byte dengan yang diunduh lebih dulu.
 
 ### Catatan lain
 

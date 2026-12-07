@@ -1,8 +1,9 @@
 {
-  "status": "partial",
+  "status": "complete",
   "seeds_selesai": [
     42,
-    43
+    43,
+    44
   ],
   "seeds_direncanakan": [
     42,
@@ -10,5 +11,5 @@
     44
   ],
   "n_test": 150,
-  "catatan": "Seed 42 (sesi Colab pertama) dan seed 43 (sesi Colab kedua, akun berbeda; manifest_seed43.json) selesai. Seed 44 berjalan saat runtime Colab terputus dan tidak ada hasilnya."
+  "catatan": "Seed 42 dari sesi Colab pertama (manifest.json); seed 43 dan 44 dari sesi Colab kedua (manifest_seed43.json, commit dan hash masukan sama). Seed 44 selesai di VM tetapi unduhan pertama hilang saat koneksi terputus; arsip yang sama diunduh ulang dan hash-nya dicocokkan."
 }
