@@ -1,0 +1,10 @@
+{
+  "status": "training_completed_eval_local",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "n_test": 150,
+  "finished_utc": "2026-12-07T18:09:18.336995+00:00"
+}

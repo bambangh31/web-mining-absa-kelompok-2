@@ -1,0 +1,13 @@
+{
+  "status": "partial",
+  "seeds_selesai": [
+    42
+  ],
+  "seeds_direncanakan": [
+    42,
+    43,
+    44
+  ],
+  "n_test": 150,
+  "catatan": "Hanya seed 42 selesai. Seed 43 dihentikan (unit komputasi Colab hampir habis: 0,18 unit tersisa, 1,32 unit/jam); seed 44 tidak dijalankan."
+}

@@ -62,31 +62,84 @@ F1 pasangan pada 150 ulasan uji (seed 42, satu run):
 - Di antara model yang dievaluasi di sini, urutannya tidak berubah: Gemini
   (0,842), Qwen (0,741), lalu B1-LR/SVM/NB. Tabel lengkap dan confusion matrix ada di `evaluasi_b1/`.
 
-## Yang belum dikerjakan
+## Hasil B4, B2, dan B2-L (dilatih ulang di Colab T4)
 
-B4, B2, dan B2-L belum dilatih ulang. Ketiganya membutuhkan GPU Colab; laptop
-acuan (RTX 4050 6 GB, RAM 7,7 GB) tidak cukup untuk IndoBERT. Gemini dan Qwen
-tidak dilatih sehingga tidak perlu diulang. Sampai B4/B2/B2-L selesai, tabel
-delapan model di laporan memakai hasil lama untuk tiga model tersebut.
+Dijalankan 8 Desember 2026 pada commit `ce26de6` (hasil gabungan PR #27) dengan
+Tesla T4, `torch` 2.14.1, `transformers` 5.22.2. Hash empat masukan
+(`reviews_clean.csv`, `split.csv`, `verified.csv`, `gold.csv`) dicek dengan
+`assert` di Colab untuk B4 dan dicatat di `manifest.json` untuk B2 dan B2-L;
+ketiga manifest berisi hash yang sama. Kode `src/` untuk IndoBERT tidak berubah
+sejak commit yang dipakai hasil lama (`f8f8f2b`), sehingga selisih berasal dari
+label latih. Hasil lama tetap di `colab_v1/`; hasil baru di `colab_v2/`:
 
-Persiapan menjalankannya:
+- `results/bilstm/colab_v2/` (B4, seed 42/43/44; cakupan fastText 94,1%, sama
+  dengan sebelumnya)
+- `results/indobert/colab_v2/` (B2, seed 42/43/44)
+- `results/indobert_large/colab_v2/` (B2-L, **hanya seed 42**)
 
-1. Gabungkan PR ini ke `main` lebih dulu. Notebook 03, 04, dan 05 mengunduh
-   repo dari GitHub pada commit tertentu (`SOURCE_COMMIT`), jadi commit yang
-   memuat `verified.csv` baru harus sudah ada di GitHub.
-2. Ganti `SOURCE_COMMIT` di ketiga notebook dengan commit hasil gabungan itu.
-3. Notebook 05 memeriksa hash masukan. Hash `data/annotations/verified.csv`
-   (isi tersimpan di Git, akhir baris LF) menjadi
-   `e4fd03e264430846ab8b25eaa42deee2a32c3a8daca48dac5c07571b41988949`;
-   nilai lama `bb3421985df973a57a05f636bc26e60dac68097bf0898a9dbe778ce983fa1df2`
-   harus diganti.
-4. Simpan keluaran ke folder baru (misalnya `colab_v2`), jangan menimpa
-   `colab_v1`, agar perbandingan sebelum/sesudah verifikasi tetap dapat
-   diperiksa.
-5. Hitung ulang evaluasi seluruh run dengan `src/evaluate.py` pada 150 ulasan
-   uji yang sama.
+F1 pasangan pada 150 ulasan uji manual yang sama:
+
+| Model | Label latih lama | Label latih terverifikasi penuh |
+|---|---|---|
+| B1-LR (seed 42) | 0,727 | 0,697 |
+| B1-SVM (seed 42) | 0,705 | 0,706 |
+| B1-NB (seed 42) | 0,621 | 0,627 |
+| B4 BiLSTM, rata-rata 3 seed | 0,373 ± 0,016 | 0,433 ± 0,042 (0,392; 0,475; 0,433) |
+| B2 IndoBERT base, rata-rata 3 seed | 0,775 ± 0,013 | 0,790 ± 0,012 (0,795; 0,800; 0,777) |
+| B2-L IndoBERT large, seed 42 saja | 0,743 | 0,809 |
+| B2-L, rata-rata 3 seed | 0,765 ± 0,020 | belum ada (hanya 1 seed) |
+| B3-Gemini (tanpa pelatihan) | 0,842 | 0,842 |
+| B3-Qwen (tanpa pelatihan) | 0,741 | 0,741 |
+
+Tabel lengkap, per aspek, bootstrap, dan confusion matrix ada di
+`evaluasi_semua/`. Untuk B4 dan B2 rata-rata tiga seed ada di
+`rata_rata_seed.json` pada folder `colab_v2`.
+
+Pembacaan yang aman dari angka ini:
+
+- Gemini tetap tertinggi (0,842). Selisih dengan B2 dan B2-L tidak nyata pada
+  bootstrap untuk sebagian seed (B2 seed 42 [-0,002; 0,098], seed 43
+  [-0,001; 0,090], B2-L seed 42 [-0,011; 0,081]), tetapi nyata untuk B2 seed
+  44 [0,021; 0,113] dan semua model B1, B4, dan Qwen. Dengan 150 ulasan uji,
+  selisih kecil tidak dapat dibedakan.
+- Model neural naik setelah seluruh label diverifikasi, sedangkan B1-LR turun
+  dan B1-SVM/NB hampir tidak berubah. Ini satu eksperimen per kondisi; tidak
+  diuji apakah kenaikan B2 (0,775 menjadi 0,790) melebihi variasi antar seed,
+  yang sendiri sekitar 0,012.
+- B2-L hanya punya satu seed, jadi tidak ada rata-rata dan simpangan baku.
+  Perbandingan seed 42 lama dan baru (0,743 menjadi 0,809) tidak boleh dibaca
+  sebagai perbandingan rata-rata tiga seed. Pada hasil lama, seed 42 adalah
+  seed terendah dari ketiganya.
+- B4 bervariasi besar antar seed (0,392 sampai 0,475). Skor rata-ratanya masih
+  jauh di bawah model lain.
+
+### Cara menjalankan
+
+Pelatihan dijalankan lewat Colab MCP Server (commit `b9ab3899` dari
+`googlecolab/colab-mcp`) yang menjalankan sel notebook 03, 04, dan 05 di tab
+Colab. Berbeda dari notebook: pelatihan memakai `subprocess` dengan keluaran
+ditangkap dan tidak mengunduh ZIP per seed; hasil hanya dikemas dan diunduh
+setelah selesai. Perintah pelatihan dan argumennya sama. Evaluasi
+(`src/evaluate.py` dan `rata_rata_seed.json`) dihitung di laptop dari prediksi
+yang diunduh, bukan di Colab. Hash `.tar.gz` yang diunduh dicocokkan dengan
+hash yang dicetak di Colab sebelum dipakai.
+
+### B2-L: seed 43 dan 44 belum ada
+
+Colab melaporkan sisa 0,18 unit komputasi dengan laju sekitar 1,32 unit per
+jam, sekitar 8 menit. Satu seed B2-L butuh sekitar 17 menit (seed 42: 1.028
+detik). Seed 43 dihentikan di tengah jalan dan seed 44 tidak dijalankan; tidak
+ada hasil parsial dari seed 43 yang dipakai. Hanya seed 42 yang tersimpan.
+
+Untuk melengkapi: jalankan `notebooks/04_indobert_large_colab.ipynb` dengan
+`SEEDS = [43, 44]` di akun atau waktu dengan kuota GPU yang cukup, simpan ke
+folder yang sama (`colab_v2`), lalu hitung ulang evaluasi. Alternatifnya
+laporkan B2-L dengan satu seed dan nyatakan batasnya.
+
+### Catatan lain
 
 Hash `verified.csv` yang tercatat di `data/annotations/final_v1/report.json`
 dan `results/kesepakatan/ringkasan.json` dihitung dari berkas di Windows (akhir
-baris CRLF), sama seperti sebelumnya. Hash di atas dihitung dari isi di Git
-(LF), karena Colab mengunduh dari Git.
+baris CRLF). Hash di notebook (`e4fd03e264430846ab8b25eaa42deee2a32c3a8daca48dac5c07571b41988949`)
+dihitung dari isi di Git (LF), karena Colab mengunduh dari Git. Notebook 03, 04,
+dan 05 sudah diperbarui ke commit `ce26de6` dan hash baru.
