@@ -1,7 +1,8 @@
 {
   "status": "partial",
   "seeds_selesai": [
-    42
+    42,
+    43
   ],
   "seeds_direncanakan": [
     42,
@@ -9,5 +10,5 @@
     44
   ],
   "n_test": 150,
-  "catatan": "Hanya seed 42 selesai. Seed 43 dihentikan (unit komputasi Colab hampir habis: 0,18 unit tersisa, 1,32 unit/jam); seed 44 tidak dijalankan."
+  "catatan": "Seed 42 (sesi Colab pertama) dan seed 43 (sesi Colab kedua, akun berbeda; manifest_seed43.json) selesai. Seed 44 berjalan saat runtime Colab terputus dan tidak ada hasilnya."
 }
