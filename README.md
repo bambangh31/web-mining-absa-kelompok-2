@@ -16,7 +16,7 @@ LLM yang diverifikasi anggota), set uji manual tanpa label LLM, IndoBERT-p1,
 tugas multi-aspek dengan delapan kategori, dan delapan model yang
 dilaporkan per aspek. Kode pipeline lengkap tersedia (lihat
 [cara menjalankan dan menguji](docs/project/pipeline.md)); hasil akhir
-untuk B1 dan Gemini tersedia sejak 11 November 2026 dengan label satu anotator (Jap): 150 ulasan uji, 125 ulasan latih/validasi terverifikasi (lihat [status implementasi](docs/project/implementation-status.md)).
+tersedia untuk delapan model pada 150 ulasan uji berlabel satu anotator (Jap). Sejak 8 Desember 2026 seluruh 500 label latih/validasi sudah diverifikasi empat anggota dan B1, B4, B2, serta B2-L dilatih ulang (lihat [hasil terbaru](results/verifikasi_500/README.md) dan [status implementasi](docs/project/implementation-status.md)).
 
 | Anggota | NRP | Peran awal |
 |---|---|---|
@@ -141,6 +141,10 @@ memprediksi atau mengklaim label gold sudah tersedia.
   memuat pemodelan dan evaluasi delapan jenis model. Laporan week 13
   tetap merangkum seluruh pekerjaan week 10-12.
 
+Catatan: angka di bagian bertanggal 17 November 2026 di bawah memakai label latih
+sebelum verifikasi penuh (hanya 125 dari 500 ulasan diperiksa manusia). Angka
+terbaru ada di bagian [Pembaruan 8 Desember 2026](#pembaruan-8-desember-2026-verifikasi-500-ulasan-dan-pelatihan-ulang).
+
 Pembaruan 17 November 2026: [IndoBERT base sudah selesai](results/indobert/README.md)
 untuk seed 42, 43, dan 44 di Colab T4. F1 pasangan pada 150 ulasan uji:
 0,774; 0,764; dan 0,789 (rata-rata 0,775 ± 0,013). Hasilnya telah ditambahkan
@@ -185,5 +189,37 @@ SD sampel hanya untuk tiga model neural yang dijalankan tiga seed; Qwen
 adalah satu run inferensi langsung. [Audit Qwen](results/qwen/README.md)
 dan [evaluasi 14 run](results/metrics/uji_delapan_model/) memuat metrik,
 confusion matrix, serta 38 masalah kutipan pada 28 ulasan. Label tetap berasal
-dari satu anotator dan 375 label latih/validasi belum diverifikasi.
-Laporan Week 12/13 diperbarui; pengumpulan ke dosen tidak dilakukan otomatis.
+dari satu anotator. Pada tanggal itu 375 label latih/validasi belum diverifikasi;
+keadaan itu berubah pada 8 Desember 2026 (bagian di bawah).
+Laporan Week 12/13 memakai angka 17 November 2026 dan tidak diubah.
+
+## Pembaruan 8 Desember 2026: verifikasi 500 ulasan dan pelatihan ulang
+
+Keempat anggota memverifikasi 125 ulasan latih/validasi masing-masing, sehingga
+seluruh 500 label di `data/annotations/verified.csv` kini diperiksa manusia
+(sebelumnya hanya 125 dari Jap; 375 lainnya label Gemini mentah). Sel
+dikoreksi 2,4% (96 dari 4.000), ulasan diterima utuh 83,8%, 52,8 detik per
+ulasan (tiga pemeriksa; Jap tidak mencatat waktu). Setiap ulasan hanya
+diperiksa satu orang, jadi konsistensi antar-pemeriksa tidak dapat diukur.
+Label uji tidak berubah: 150 ulasan, satu anotator (Jap), tanpa label LLM.
+
+B1, B4, B2, dan B2-L dilatih ulang pada label baru. Gemini dan Qwen tidak
+dilatih sehingga skornya tetap. F1 pasangan pada 150 ulasan uji yang sama:
+
+| Model | Label lama (17 Nov) | Label terverifikasi penuh (8 Des) |
+|---|---|---|
+| Gemini (tanpa pelatihan) | 0,842 | 0,842 |
+| IndoBERT base, tiga seed | 0,775 ± 0,013 | 0,790 ± 0,012 |
+| IndoBERT large, tiga seed | 0,765 ± 0,020 | 0,782 ± 0,023 |
+| Qwen (tanpa pelatihan) | 0,741 | 0,741 |
+| Logistic Regression (seed 42) | 0,727 | 0,697 |
+| Linear SVM (seed 42) | 0,705 | 0,706 |
+| Naive Bayes (seed 42) | 0,621 | 0,627 |
+| BiLSTM, tiga seed | 0,373 ± 0,016 | 0,433 ± 0,042 |
+
+Gemini tetap tertinggi. Kenaikan B2, B2-L, dan B4 sebanding dengan variasi
+antar seed dan tidak diuji signifikansinya; penurunan B1-LR tidak ditutupi.
+Selisih Gemini dengan IndoBERT tidak nyata pada sebagian seed (150 ulasan uji).
+Rincian, bootstrap, dan asal tiap seed ada di
+[results/verifikasi_500](results/verifikasi_500/README.md); hasil lama tetap di
+folder `colab_v1`.

@@ -91,10 +91,12 @@ dibandingkan dengan `src/compare_labels.py`.
    menjadi sumber contoh few-shot untuk prompt LLM.
 2. Latih dan validasi (400 + 100 ulasan): LLM memberi label lebih dulu,
    lalu satu anggota memeriksa setiap ulasan dan menyetujui atau mengoreksi
-   labelnya. Panduan ini tetap menjadi acuan; label LLM bukan acuan.
-3. Uji (300 ulasan): dua anggota melabeli secara mandiri tanpa melihat label
-   LLM. Hitung Cohen's kappa per aspek; perbedaan diselesaikan oleh anotator
-   ketiga.
+   labelnya. Terlaksana 8 Desember 2026: keempat anggota memeriksa 125 ulasan
+   masing-masing, sehingga seluruh 500 ulasan diperiksa manusia. Panduan ini tetap menjadi acuan; label LLM bukan acuan.
+3. Uji: rancangan 300 ulasan dilabeli dua anggota secara mandiri tanpa melihat
+   label LLM, dengan Cohen's kappa per aspek dan adjudikasi anotator ketiga.
+   Terlaksana (keputusan 11 November 2026): 150 ulasan dilabeli Jap saja tanpa
+   label LLM; tidak ada anotator kedua, adjudikasi, atau kappa antar-anotator.
 4. Label LLM asli, label hasil verifikasi, dan label manual disimpan di file
    terpisah, dihubungkan dengan `reviewId`.
 
@@ -113,9 +115,9 @@ boleh diunggah.
 |---|---|
 | `split.csv` | `reviewId`, `split` (`kalibrasi`, `gold_train`, `gold_val`, `gold_test`, `silver`) |
 | `gold_<nama>.csv` | Label satu anotator: `reviewId`, `annotator`, delapan kolom aspek |
-| `gold.csv` | Label manual final setelah perbedaan diselesaikan, kolom sama tanpa `annotator` |
+| `gold.csv` | Label manual set uji (`final_v1/gold.csv`): 150 ulasan, satu anotator (Jap), kolom sama tanpa `annotator` |
 | `llm_<model>.csv` | Label LLM untuk 800 ulasan latih/validasi/uji: `reviewId`, `model`, `prompt_version`, delapan kolom aspek |
-| `verified.csv` | Label latih dan validasi setelah verifikasi: `reviewId`, `verifier`, `model`, `prompt_version`, delapan kolom aspek |
+| `verified.csv` | Label latih dan validasi setelah verifikasi: `reviewId`, `verifier`, `model`, `prompt_version`, delapan kolom aspek. Sejak 8 Desember 2026: 500 ulasan, semuanya diperiksa manusia (125 per `verifier`) |
 
 Delapan kolom aspek memakai nama kategori di atas dan berisi salah satu dari
 empat label. Respons mentah LLM dan daftar penyebutan (berisi potongan
@@ -131,4 +133,6 @@ Lembar berisi teks disimpan di `data/annotation_workspace/` dan tidak
 diunggah. Hasil ekspor tanpa teks disimpan dalam subfolder berversi,
 misalnya `data/annotations/final_v1/gold.csv`. Dataset sudah tersedia pada
 4 November 2026; lembar kosong kalibrasi/gold telah dibuat lokal.
-Kalibrasi manusia, label gold, dan kappa aktual belum tersedia.
+Status 8 Desember 2026: kalibrasi 50 ulasan dan 150 label uji (Jap) tersedia;
+verifikasi 500 ulasan selesai; kappa antar-anotator tidak ada karena satu
+anotator.

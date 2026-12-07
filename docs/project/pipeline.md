@@ -132,18 +132,20 @@ ulasan diterima utuh, detik per ulasan, dan pola koreksi). Ekspor menolak
 lembar yang belum lengkap, Pengganti yang kosong atau sama dengan label LLM,
 dan `umum` yang bertabrakan dengan aspek khusus.
 
-### Satu pemeriksa (keputusan 11 November 2026)
+### Satu pemeriksa (keputusan 11 November 2026, digantikan 8 Desember 2026)
 
-Hanya lembar `verifikasi_jap.xlsx` yang diisi. Sisa ulasan tetap memakai
-label LLM dengan kolom `verifier` kosong:
+Awalnya hanya lembar `verifikasi_jap.xlsx` yang diisi. Sisa ulasan tetap memakai
+label LLM dengan kolom `verifier` kosong. Pada 8 Desember 2026 keempat lembar
+diisi (125 ulasan per orang) dan `verified.csv` diekspor tanpa
+`--fill-unverified`: 500 ulasan, semua diperiksa manusia. Perintah lama:
 
 ```text
 python src/verification.py export --llm data/annotations/llm_gemini-3.5-flash-lite.csv --members jap --fill-unverified
 ```
 
-## 6. Label uji manual (dua orang, tanpa label LLM)
+## 6. Label uji manual (satu orang, tanpa label LLM)
 
-Pelaksanaan 11 November 2026 hanya satu anotator. Ekspor kalibrasi, 150
+Rancangan awal dua orang; pelaksanaan 11 November 2026 hanya satu anotator (150 ulasan). Ekspor kalibrasi, 150
 label uji, dan kesepakatan dengan Gemini:
 
 ```text
@@ -180,8 +182,10 @@ Keluaran mencakup `confusion_matrix/gabungan.png` (empat model),
 `tidak_disebut`, `positif`, `negatif`, `netral`. Matriks gabungan memuat
 150 × 8 keputusan; setiap matriks aspek memuat 150 keputusan.
 
-Perintah di bawah merupakan rencana perluasan setelah semua model berikut
-selesai dilatih; berkas B4, B2, dan B2-L belum tersedia pada laporan week 13:
+Perintah di bawah adalah perluasan untuk semua model. Berkas B4, B2, dan B2-L
+belum tersedia pada laporan week 13 tetapi sudah dihasilkan setelahnya (hasil
+terkini di `results/verifikasi_500/`; evaluasi 14 run dengan perintah yang sama
+ada di `results/verifikasi_500/evaluasi_semua/`):
 
 ```text
 python src/models_classic.py --labels data/annotations/verified.csv --predict-split gold_test
@@ -263,3 +267,12 @@ Pembaruan large 17 November 2026: notebook `04_indobert_large_colab.ipynb` seles
 Pembaruan hasil B4, 17 November 2026: tiga seed BiLSTM telah selesai dan [diverifikasi](../../results/bilstm/README.md), F1 pasangan 0,373 ± 0,016. Evaluasi 13 run dan matriks tujuh model ada di `results/metrics/uji_tujuh_model/`. Notebook 05 tetap tersedia untuk reproduksi. Qwen belum dievaluasi.
 
 Pembaruan Qwen 17 November 2026: inferensi 150 ulasan/75 batch selesai, F1 pasangan 0,741 dan macro-F1 sentimen 0,664. [Respons dan audit](../../results/qwen/README.md); [evaluasi 14 run/delapan jenis model](../../results/metrics/uji_delapan_model/). Semua model sudah memiliki hasil.
+
+Pembaruan 8 Desember 2026: setelah seluruh 500 label diverifikasi, B1 dilatih
+ulang di laptop (`results/verifikasi_500/b1/`) dan B4, B2, B2-L di Colab T4
+pada commit `ce26de6` (`results/{bilstm,indobert,indobert_large}/colab_v2/`).
+Evaluasi 14 run pada 150 ulasan uji ada di
+`results/verifikasi_500/evaluasi_semua/`; F1 pasangan B4 0,433 ± 0,042, B2
+0,790 ± 0,012, B2-L 0,782 ± 0,023, B1-LR/SVM/NB 0,697/0,706/0,627, Gemini 0,842,
+Qwen 0,741. Hasil 17 November di bagian atas tidak diubah dan tetap menjadi
+pembanding.

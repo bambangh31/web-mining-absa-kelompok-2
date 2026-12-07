@@ -4,6 +4,13 @@ Disusun 11 November 2026 dari kode dan data di repo (commit `34b0ed9`).
 Semua angka dan contoh di sini diambil dari file sungguhan, bukan perkiraan.
 Kalau ada yang belum dijalankan, ditulis jelas "belum ada hasil".
 
+> **Catatan 8 Desember 2026:** catatan ini ditulis 11 November 2026 dan tidak
+> diperbarui. Beberapa hal di dalamnya sudah tidak berlaku: `gold_test` akhirnya
+> 150 ulasan dengan satu anotator (bukan 300 ulasan dua orang, tanpa kappa
+> antar-anotator), dan seluruh 500 label latih/validasi sudah diverifikasi
+> (sebelumnya 125). Slide tidak dikerjakan sesuai arahan dosen. Angka terkini:
+> [results/verifikasi_500](../results/verifikasi_500/README.md).
+
 Isi:
 
 1. [Lima kelompok data (split)](#1-lima-kelompok-data-split)

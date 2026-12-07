@@ -1,5 +1,10 @@
 # Hasil aktual IndoBERT base
 
+> **Catatan 8 Desember 2026:** hasil di folder ini memakai label latih sebelum
+> verifikasi penuh (hanya 125 dari 500 label diperiksa manusia). Hasil setelah
+> verifikasi penuh ada di [`../verifikasi_500/`](../verifikasi_500/README.md); folder ini
+> dipertahankan sebagai pembanding dan tidak diubah.
+
 Paket `hasil_indobert_lengkap.zip` diterima dari pengguna pada 17 November
 2026. Isi aslinya disimpan di `colab_v1/`; `verifikasi.json` mencatat hash
 ZIP, manifest sumber, dan hasil penghitungan ulang.

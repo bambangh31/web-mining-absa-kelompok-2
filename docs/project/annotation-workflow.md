@@ -1,19 +1,37 @@
 # Alur kalibrasi dan anotasi Bambang
 
-Disiapkan 3 November 2026 untuk week 11-12. Mengikuti
+Disiapkan 3 November 2026 untuk week 11-12 dan **tidak dijalankan sepenuhnya**:
+pelaksanaan aktual (satu anotator untuk set uji; verifikasi 500 ulasan oleh empat
+anggota) dijelaskan di dua bagian "Perubahan" berikut. Bagian 1-3 di bawahnya
+menjelaskan alat dan rancangan awal empat anotator. Mengikuti
 [keputusan metode](method-decisions.md) dan
 [panduan aspek](../../data/annotations/README.md). Ini perangkat kerja,
 bukan klaim bahwa kalibrasi atau anotasi manusia sudah dilakukan.
 
 ## Perubahan 11 November 2026: satu anotator
 
-Kalibrasi, gold, dan verifikasi hanya dikerjakan Jap. Lembar anggota lain
-dihapus. Yang dipakai: 50 kalibrasi, 150 ulasan uji (label tanpa LLM), dan
-125 ulasan latih/validasi terverifikasi. `annotation.py audit/finalize`
+Kalibrasi dan gold hanya dikerjakan Jap. Lembar anggota lain dihapus. Yang
+dipakai: 50 kalibrasi dan 150 ulasan uji (label tanpa LLM). Verifikasi
+latih/validasi awalnya hanya 125 ulasan Jap; diperluas pada 8 Desember 2026
+(lihat bagian berikut). `annotation.py audit/finalize`
 tetap memerlukan empat lembar; untuk satu anotator gunakan
 `python src/single_annotator.py --annotator jap`, yang memeriksa ID dan hash
 teks yang sama. Kappa antar-manusia diganti kesepakatan dengan Gemini
 (`results/kesepakatan/`). Rincian ada di [pipeline](pipeline.md).
+
+## Perubahan 8 Desember 2026: verifikasi 500 ulasan oleh empat anggota
+
+Keempat anggota memverifikasi 125 ulasan latih/validasi masing-masing dengan
+lembar `data/annotation_workspace/verifikasi/verifikasi_<nama>.xlsx` (dua
+langkah: Cek `setuju`/`salah`, Pengganti hanya bila `salah`). Hasil diekspor
+dengan `python src/verification.py export --llm data/annotations/llm_gemini-3.5-flash-lite.csv`
+menjadi `verified.csv` 500 ulasan, semuanya dengan `verifier` terisi (tanpa
+`--fill-unverified`). Tingkat koreksi 2,4%, ulasan diterima utuh 83,8%.
+Tiap ulasan hanya diperiksa satu orang, sehingga kesepakatan antar-pemeriksa
+tidak dapat dihitung. Set uji tetap satu anotator (150 ulasan) dan tidak ada
+anotator kedua. `single_annotator.py` hanya membaca baris `verifier == jap`,
+sehingga angka kesepakatan dengan Gemini tidak berubah. Rincian di
+[results/verifikasi_500](../../results/verifikasi_500/README.md).
 
 ## Perubahan 6 November 2026
 
@@ -24,8 +42,8 @@ dari nol. Rinciannya ada di
 | Bagian | Cara pelabelan | Status alat |
 |---|---|---|
 | Kalibrasi (50) | Manual oleh empat anggota, tidak berubah | Siap |
-| `gold_test` (300) | Manual oleh dua anggota tanpa label LLM, tidak berubah | Siap |
-| `gold_train` (400), `gold_val` (100) | LLM memberi label, lalu satu anggota memverifikasi dan mengoreksi | Belum ada; perlu lembar berisi label LLM |
+| `gold_test` (300) | Rancangan: manual oleh dua anggota tanpa label LLM. Terlaksana: 150 ulasan oleh Jap | Selesai (150) |
+| `gold_train` (400), `gold_val` (100) | LLM memberi label, lalu satu anggota memverifikasi dan mengoreksi | Selesai: 500 ulasan, empat anggota |
 
 Kebutuhan alat verifikasi, dari [tinjauan pustaka](literature-review.md#1-pelabelan-dengan-bantuan-llm):
 
@@ -57,8 +75,8 @@ untuk dilabeli. Split dan penugasan tidak berubah.
 Lembar kosong dari data nyata sudah disiapkan lokal pada 4 November 2026:
 50 kalibrasi dan 275 penugasan gold per orang. Hasil preprocessing ada di
 [laporan preprocessing](../../results/preprocessing/v1/README.md).
-Label gold, kappa kelompok, dan pedoman final belum tersedia.
-Jangan mengambil sampel baru yang berbeda untuk tiap anggota. Kalibrasi
+Pada 4 November 2026 label gold, kappa kelompok, dan pedoman final belum
+tersedia; status terkini ada di bagian "Perubahan" di atas. Jangan mengambil sampel baru yang berbeda untuk tiap anggota. Kalibrasi
 tetap terpisah dari gold dan silver.
 
 ## 1. Buat lembar kosong setelah data diterima
