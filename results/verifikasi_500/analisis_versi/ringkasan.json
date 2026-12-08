@@ -1,0 +1,260 @@
+{
+  "manusia": {
+    "n_ulasan": 650,
+    "sumber": "150 uji manual + 500 latih/validasi terverifikasi",
+    "keluhan_per_aspek": {
+      "performa": {
+        "negatif": 207,
+        "disebut": 208,
+        "porsi_negatif": 0.31846153846153846,
+        "ci95": [
+          0.28380193106466894,
+          0.35525437859809955
+        ]
+      },
+      "pembaruan_aplikasi": {
+        "negatif": 201,
+        "disebut": 204,
+        "porsi_negatif": 0.30923076923076925,
+        "ci95": [
+          0.27490744318016774,
+          0.3457957974824026
+        ]
+      },
+      "akun_login": {
+        "negatif": 182,
+        "disebut": 190,
+        "porsi_negatif": 0.28,
+        "ci95": [
+          0.24685195971987134,
+          0.31573322910873797
+        ]
+      },
+      "fitur_kesehatan": {
+        "negatif": 130,
+        "disebut": 161,
+        "porsi_negatif": 0.2,
+        "ci95": [
+          0.17105146587319525,
+          0.2324737916203628
+        ]
+      },
+      "registrasi_data": {
+        "negatif": 104,
+        "disebut": 113,
+        "porsi_negatif": 0.16,
+        "ci95": [
+          0.13382588225237904,
+          0.19016940957365344
+        ]
+      },
+      "kemudahan_penggunaan": {
+        "negatif": 44,
+        "disebut": 51,
+        "porsi_negatif": 0.06769230769230769,
+        "ci95": [
+          0.05080936994768587,
+          0.08965523187636448
+        ]
+      },
+      "umum": {
+        "negatif": 31,
+        "disebut": 49,
+        "porsi_negatif": 0.047692307692307694,
+        "ci95": [
+          0.033799549766961694,
+          0.06690006922332586
+        ]
+      },
+      "layanan_pelanggan": {
+        "negatif": 20,
+        "disebut": 23,
+        "porsi_negatif": 0.03076923076923077,
+        "ci95": [
+          0.020005047058050666,
+          0.04704727876520683
+        ]
+      }
+    },
+    "konsistensi_rating": {
+      "bintang_4_5": 87,
+      "bintang_4_5_hanya_negatif": 28,
+      "bintang_1_2": 532,
+      "bintang_1_2_hanya_positif": 0,
+      "porsi_bertentangan": 0.043076923076923075
+    },
+    "ulasan_multi_aspek": 0.44
+  },
+  "model": {
+    "model": "B1-LR",
+    "config": {
+      "nilai_terpilih": 1.0,
+      "label_latih": "data\\annotations\\verified.csv",
+      "n_latih": 400
+    },
+    "n_ulasan": 32843,
+    "tanpa_versi": 6889,
+    "versi_dianalisis": 66,
+    "min_ulasan_per_versi": 50,
+    "aspek_andal": [
+      "akun_login",
+      "registrasi_data",
+      "fitur_kesehatan",
+      "performa",
+      "pembaruan_aplikasi"
+    ],
+    "f1_pasangan_uji": {
+      "akun_login": 0.7777777777777778,
+      "registrasi_data": 0.6666666666666666,
+      "fitur_kesehatan": 0.6666666666666666,
+      "performa": 0.8297872340425532,
+      "kemudahan_penggunaan": 0.0,
+      "pembaruan_aplikasi": 0.7466666666666667,
+      "layanan_pelanggan": 0.0,
+      "umum": 0.0
+    },
+    "keluhan_per_aspek": {
+      "pembaruan_aplikasi": {
+        "negatif": 9679,
+        "disebut": 9679,
+        "porsi_negatif": 0.2947051122004689,
+        "ci95": [
+          0.2897985923368581,
+          0.29965965256179306
+        ]
+      },
+      "akun_login": {
+        "negatif": 9607,
+        "disebut": 9616,
+        "porsi_negatif": 0.29251286423286543,
+        "ci95": [
+          0.2876173438226401,
+          0.2974569179292113
+        ]
+      },
+      "performa": {
+        "negatif": 9387,
+        "disebut": 9388,
+        "porsi_negatif": 0.28581432877629936,
+        "ci95": [
+          0.2809532767661055,
+          0.2907254809260802
+        ]
+      },
+      "fitur_kesehatan": {
+        "negatif": 6641,
+        "disebut": 7030,
+        "porsi_negatif": 0.202204427122979,
+        "ci95": [
+          0.1978955103517163,
+          0.20658300121391318
+        ]
+      },
+      "registrasi_data": {
+        "negatif": 4560,
+        "disebut": 4566,
+        "porsi_negatif": 0.13884237128155164,
+        "ci95": [
+          0.13514488857260706,
+          0.14262433231954716
+        ]
+      },
+      "kemudahan_penggunaan": {
+        "negatif": 900,
+        "disebut": 903,
+        "porsi_negatif": 0.027403099595043084,
+        "ci95": [
+          0.025691975333179542,
+          0.02922476892998883
+        ]
+      },
+      "umum": {
+        "negatif": 337,
+        "disebut": 971,
+        "porsi_negatif": 0.010260938403921688,
+        "ci95": [
+          0.009226870668575547,
+          0.011409560932811664
+        ]
+      },
+      "layanan_pelanggan": {
+        "negatif": 205,
+        "disebut": 206,
+        "porsi_negatif": 0.006241817129982036,
+        "ci95": [
+          0.005445872925619357,
+          0.007153256239968364
+        ]
+      }
+    },
+    "konsistensi_rating": {
+      "bintang_4_5": 4266,
+      "bintang_4_5_hanya_negatif": 1864,
+      "bintang_1_2": 26961,
+      "bintang_1_2_hanya_positif": 52,
+      "porsi_bertentangan": 0.05833815424900283
+    },
+    "puncak_per_aspek": {
+      "akun_login": {
+        "tertinggi": [
+          "5.14.1",
+          0.5582278481012658,
+          790
+        ],
+        "terendah": [
+          "5.3.2",
+          0.08285565398645128,
+          1919
+        ]
+      },
+      "registrasi_data": {
+        "tertinggi": [
+          "6.2.2",
+          0.3660377358490566,
+          265
+        ],
+        "terendah": [
+          "5.3.2",
+          0.026576341844710787,
+          1919
+        ]
+      },
+      "fitur_kesehatan": {
+        "tertinggi": [
+          "5.5.2",
+          0.4842300556586271,
+          539
+        ],
+        "terendah": [
+          "8.8.2",
+          0.05531914893617021,
+          235
+        ]
+      },
+      "performa": {
+        "tertinggi": [
+          "5.3.2",
+          0.5997915581031787,
+          1919
+        ],
+        "terendah": [
+          "8.5.0",
+          0.04,
+          50
+        ]
+      },
+      "pembaruan_aplikasi": {
+        "tertinggi": [
+          "5.3.2",
+          0.5117248566961959,
+          1919
+        ],
+        "terendah": [
+          "8.4.1",
+          0.01875,
+          160
+        ]
+      }
+    }
+  }
+}

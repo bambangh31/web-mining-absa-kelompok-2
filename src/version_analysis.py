@@ -2,8 +2,9 @@
 
 Dua sumber label, dilaporkan terpisah:
 
-1. Label yang diperiksa manusia (275 ulasan: 150 uji label manual dan 125
-   latih/validasi terverifikasi). Dipakai untuk urutan aspek yang paling
+1. Label yang diperiksa manusia (150 uji label manual ditambah ulasan
+   latih/validasi yang `verifier`-nya terisi: 125 sebelum 8 Desember 2026, 500
+   sesudahnya). Dipakai untuk urutan aspek yang paling
    dikeluhkan (TB1) dan konsistensi rating, karena paling dapat dipercaya.
 2. Prediksi model terlatih terbaik (B1-LR, dilatih pada label latih yang sama)
    untuk semua ulasan bersih, termasuk duplikat, agar setiap versi punya
@@ -96,7 +97,7 @@ def main():
     human = {**verified, **gold}
     human_ids = sorted(human)
     result = {
-        "manusia": {"n_ulasan": len(human_ids), "sumber": "150 uji manual + 125 latih/validasi terverifikasi",
+        "manusia": {"n_ulasan": len(human_ids), "sumber": f"{len(gold)} uji manual + {len(verified)} latih/validasi terverifikasi",
                     "keluhan_per_aspek": complaint_table(human, human_ids),
                     "konsistensi_rating": rating_conflict(human, human_ids, score),
                     "ulasan_multi_aspek": sum(sum(human[r][a] != NONE for a in SPECIFIC) >= 2
