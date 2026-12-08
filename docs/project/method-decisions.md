@@ -3,6 +3,9 @@
 Ditetapkan 3 November 2026 setelah topik disetujui kelompok, lalu diubah
 6 November 2026 mengikuti [masukan dosen](#masukan-dosen-6-november-2026)
 dan 10 November 2026 saat [implementasi](#implementasi-10-november-2026).
+Pelaksanaan aktual menyimpang dari rancangan pada dua hal (satu anotator untuk
+set uji, dan verifikasi 500 label oleh empat anggota); lihat
+[Pelaksanaan aktual](#pelaksanaan-aktual-8-desember-2026) dan [Riwayat](#riwayat).
 Setiap keputusan disertai alasan dan bukti. Jika keputusan berubah, catat di
 bagian [Riwayat](#riwayat) beserta eksperimen yang perlu diulang.
 
@@ -11,15 +14,15 @@ bagian [Riwayat](#riwayat) beserta eksperimen yang perlu diulang.
 | Bagian | Keputusan |
 |---|---|
 | Bentuk tugas | ACSA multi-aspek dengan delapan kategori: satu ulasan bisa memuat beberapa aspek, masing-masing dengan sentimennya sendiri. Anotasi rinci mencatat kata aspek, kategori, sentimen, dan bukti per penyebutan |
-| Label latih dan validasi | 400 + 100 ulasan diberi label oleh LLM, lalu diverifikasi dan dikoreksi manusia |
-| Label uji | 300 ulasan dilabeli manual oleh dua orang tanpa melihat label LLM |
+| Label latih dan validasi | 400 + 100 ulasan diberi label oleh LLM, lalu diverifikasi dan dikoreksi manusia (terlaksana: 500 ulasan, 125 per anggota) |
+| Label uji | Rancangan: 300 ulasan, dua orang, tanpa melihat label LLM. **Terlaksana: 150 ulasan, satu anotator (Jap)**, tanpa label LLM; 150 ulasan `gold_test` lain tidak berlabel manusia |
 | Data latih | Sama untuk semua model: 400 ulasan latih terverifikasi |
 | LLM pra-label | Gemini melalui kuota gratis Gemini API (`gemini-3.5-flash-lite`, prompt v1); cadangan model lokal `qwen3.5:4b` lewat Ollama |
 | Model yang dibandingkan | TF-IDF + Logistic Regression, Linear SVM, Naive Bayes; BiLSTM + fastText; IndoBERT-p1 base dan large; Gemini dan `qwen3.5:4b` langsung |
 | Encoder | `indobenchmark/indobert-base-p1` (utama) dan `indobenchmark/indobert-large-p1`, klasifikasi sentence-pair (ulasan, aspek) |
 | Pelaporan | Semua metrik dilaporkan keseluruhan dan per aspek untuk setiap model |
 | Preprocessing | 13 aturan di bawah, semuanya sudah diterapkan (aturan 12 di `src/text_features.py`); tanpa stopword removal, tanpa stemming |
-| Pembagian data | 50 kalibrasi, 400 latih, 100 validasi, 300 uji, sisanya tanpa label; seed 42 |
+| Pembagian data | 50 kalibrasi, 400 latih, 100 validasi, 300 uji, sisanya tanpa label; seed 42. Hanya 150 dari 300 ulasan uji yang dilabeli dan dipakai |
 | Python | 3.14; PyTorch CUDA dari indeks PyTorch |
 
 ## Masukan dosen 6 November 2026
@@ -40,7 +43,9 @@ Pertanyaan penelitian setelah perubahan ini (menggantikan RQ1 dan RQ2 di
 [usulan week 10](../week-10/README.md#pertanyaan-penelitian)):
 
 - RQ1: Seberapa sesuai label LLM dengan label manual set uji (Cohen's kappa,
-  F1), dan berapa persen label LLM dikoreksi saat verifikasi?
+  F1), dan berapa persen label LLM dikoreksi saat verifikasi? Terjawab pada
+  150 ulasan uji satu anotator: kesepakatan sel 94,6%, kappa rata-rata 0,777
+  (`results/kesepakatan/`); 2,4% sel latih/validasi dikoreksi.
 - RQ2: Bila dilatih pada data terverifikasi yang sama, model mana yang
   terbaik secara keseluruhan dan per aspek: TF-IDF (LR, SVM, NB), BiLSTM,
   IndoBERT base dan large, atau LLM yang dipakai langsung?
@@ -62,7 +67,7 @@ Pertanyaan penelitian setelah perubahan ini (menggantikan RQ1 dan RQ2 di
 Label manual pada lembar Excel 354 ulasan bukan set uji: hanya 5 ulasan
 termasuk `gold_test`, 7 `gold_train`, 3 `gold_val`, 1 `kalibrasi`, dan 338
 `silver`. Lembar ini dipakai sebagai pembanding awal label LLM dan uji
-pratinjau model, bukan pengganti 300 ulasan uji yang dilabeli dua orang.
+pratinjau model, bukan pengganti set uji manual (rancangan awal 300 ulasan dua orang; terlaksana 150 ulasan satu orang).
 
 ## Bentuk tugas
 
@@ -97,15 +102,18 @@ Semua model terlatih menerapkan aturan `umum` yang sama pada keluarannya.
 2. Pra-label LLM: LLM pra-label melabeli 400 ulasan latih dan 100 ulasan
    validasi. LLM yang sama juga melabeli 300 ulasan uji, tetapi hasilnya
    hanya dipakai sebagai prediksi pembanding, tidak ditunjukkan ke anotator.
-3. Verifikasi: setiap ulasan latih dan validasi diperiksa satu anggota. Label
+3. Verifikasi (terlaksana penuh pada 8 Desember 2026: 500 ulasan, empat
+   anggota masing-masing 125): setiap ulasan latih dan validasi diperiksa satu anggota. Label
    LLM disetujui atau dikoreksi. Label LLM asli dan label akhir disimpan.
    Lembar verifikasi memakai dua langkah per aspek: tandai `setuju` atau
    `salah`, lalu isi label pengganti hanya untuk yang `salah`. Penelitian
    menunjukkan pemeriksa lebih jarang mengoreksi bila setiap koreksi wajib
    langsung disertai pengganti. Waktu verifikasi per ulasan juga dicatat.
-4. Set uji: dua anggota melabeli setiap ulasan uji secara mandiri tanpa label
-   LLM. Perbedaan diselesaikan anggota ketiga. Cohen's kappa dihitung sebelum
-   adjudikasi.
+4. Set uji: rancangan awalnya dua anggota melabeli setiap ulasan uji secara
+   mandiri tanpa label LLM, perbedaan diselesaikan anggota ketiga, dan Cohen's
+   kappa dihitung sebelum adjudikasi. **Pada 11 November 2026 kelompok memutuskan
+   satu anotator**: Jap melabeli 150 ulasan uji tanpa label LLM. Tidak ada
+   anotator kedua, adjudikasi, maupun kappa antar-anotator.
 
 Alasan set uji tidak memakai label LLM: pemeriksa cenderung mengikuti label
 yang sudah tersedia (anchoring). Jika set uji diturunkan dari label LLM,
@@ -171,7 +179,7 @@ Alasan:
 3. Mendukung JSON schema, sehingga label selalu valid.
 4. Tidak membebani laptop dengan RAM 7,7 GB.
 
-Pembanding: `qwen3.5:4b` lokal lewat Ollama melabeli 300 ulasan uji dengan
+Pembanding: `qwen3.5:4b` lewat Ollama (dijalankan di Colab T4) memprediksi 150 ulasan uji manual dengan
 prompt yang sama (LLM besar lewat API vs LLM kecil lokal). Jika Gemini tidak
 bisa dipakai, `qwen3.5:4b` menjadi LLM pra-label.
 
@@ -268,8 +276,8 @@ Diputuskan 6 November 2026 dari perbandingan penelitian di
 [tinjauan pustaka](literature-review.md#4-perbandingan-algoritma).
 
 Semua model dilatih pada 400 ulasan latih terverifikasi yang sama, memakai
-set validasi yang sama untuk memilih konfigurasi, dan diuji pada 300 ulasan
-uji manual yang sama.
+set validasi yang sama untuk memilih konfigurasi, dan diuji pada ulasan
+uji manual yang sama (rancangan 300; terlaksana 150).
 
 | Kode | Kelompok | Model | Masukan | Data latih |
 |---|---|---|---|---|
@@ -353,7 +361,7 @@ embedding dimuat.
 |---|---|---|---|
 | Panjang maksimum | 160 token, pemotongan hanya pada teks ulasan | Sama | Persentil 99,9 ulasan 113 token ditambah deskripsi aspek |
 | Learning rate | 2e-5 | 1e-5 | Nilai umum; model large lebih tidak stabil pada data kecil |
-| Batch | 16 | 8, akumulasi gradien 2 (efektif 16) | B2 muat di 6 GB VRAM dengan fp16; B2-L di Colab T4 |
+| Batch | 16 | Bawaan kode 8 dengan akumulasi 2; dijalankan di Colab T4 sebagai micro-batch 4 dengan akumulasi 4 (efektif 16, dicatat di manifest) | B2 muat di 6 GB VRAM dengan fp16; B2-L di Colab T4 |
 | Epoch | Maksimal 10, early stopping patience 2 | Sama | Data kecil, 2.400 pasangan |
 | Warmup / weight decay | 10% / 0,01 | Sama | Pengaturan standar |
 | Kriteria early stopping | F1 pasangan pada set validasi | Sama | Sama dengan metrik utama |
@@ -371,7 +379,7 @@ Google Colab.
    setiap sampel ulang, hitung F1 pasangan setiap model (rata-rata seed bila
    ada tiga). Hitung interval 95% selisih antara model teratas dan setiap
    model lain. Selisih dianggap nyata jika interval tidak memuat nol. Dengan
-   300 ulasan uji, selisih kecil kemungkinan tidak nyata, dan hal itu
+   150 ulasan uji (rancangan 300), selisih kecil kemungkinan tidak nyata, dan hal itu
    dilaporkan apa adanya.
 3. Per aspek: laporkan model terbaik untuk setiap aspek berdasarkan
    macro-F1 sentimen dan F1 deteksi aspek.
@@ -422,8 +430,9 @@ berasal dari pengguna berbeda. Aturan 1, 2, 3, dan 5 tetap berlaku.
 5. Simpan di `data/annotations/split.csv`.
 
 `gold_train` dan `gold_val` di `split.csv` berisi ulasan latih dan validasi
-yang labelnya diverifikasi dari label LLM. `gold_test` berisi ulasan uji
-yang dilabeli manual tanpa label LLM.
+yang labelnya diverifikasi dari label LLM. `gold_test` berisi 300 ulasan uji;
+150 di antaranya dilabeli manual oleh Jap tanpa label LLM
+(`final_v1/gold.csv`) dan 150 lainnya tidak berlabel manusia.
 
 Proporsi rating di `pool`: bintang 1 75,7%, 2 6,5%, 3 4,4%, 4 2,4%, 5 11,0%.
 Sampel proporsional dipilih agar skor uji mencerminkan data nyata. Jumlah
@@ -457,8 +466,9 @@ kode menerima kedua bentuk.
   labelnya bukan `tidak_disebut`, tanpa melihat sentimen.
 - Macro-F1 sentimen per aspek: dihitung pada ulasan yang aspeknya disebut
   dalam label manual set uji.
-- Cohen's kappa per aspek atas empat label: antar-anotator pada set uji dan
-  LLM vs label manual set uji.
+- Cohen's kappa per aspek atas empat label: LLM vs label manual set uji
+  (terlaksana). Kappa antar-anotator tidak dihitung karena hanya satu
+  anotator; setiap ulasan verifikasi juga hanya diperiksa satu orang.
 - Tingkat koreksi verifikasi: persentase sel latih dan validasi yang diubah
   pemeriksa, per aspek dan keseluruhan.
 - Efisiensi: detik per 1.000 ulasan saat inferensi.
@@ -505,6 +515,8 @@ python -m pip install torch --index-url https://download.pytorch.org/whl/cu130
 | 6 Nov 2026 | Masukan dosen: data latih sama untuk semua model dari label LLM terverifikasi; IndoBERT-p1 menggantikan IndoBERTweet; tugas dinyatakan multi-aspek; tambahan Linear SVM, Naive Bayes, dan dua LLM; hasil per aspek. P1, P2, dan pelabelan silver dihapus | Masukan dosen | Belum ada eksperimen. Panjang token diukur ulang dengan tokenizer IndoBERT-p1 |
 | 10 Nov 2026 | Delapan kategori aspek (tambah `pembaruan_aplikasi`, `layanan_pelanggan`); anotasi rinci per penyebutan; aturan agregasi; normalisasi slang diterapkan; prompt v1 dan pelabelan Gemini `gemini-3.5-flash-lite` (kuota gratis 20 permintaan/hari); alat verifikasi dua langkah; kode delapan model dan evaluasi | Bukti dari pelabelan manual 354 ulasan; implementasi week 12 | Lembar kalibrasi/gold yang sudah dibuat dengan enam kolom perlu dibuat ulang (`annotation.py prepare` pada workspace baru) sebelum diisi |
 | 6 Nov 2026 | Susunan akhir delapan model: B1-LR, B1-SVM, B1-NB, B4 BiLSTM + fastText, B2 IndoBERT-p1 base, B2-L IndoBERT-p1 large, B3-Gemini, B3-Qwen; aturan penentuan model terbaik dengan paired bootstrap | Perbandingan penelitian di [tinjauan pustaka](literature-review.md) | Belum ada eksperimen |
+| 11 Nov 2026 | Kalibrasi, set uji, dan verifikasi hanya dikerjakan Jap: 150 ulasan uji berlabel manusia (bukan 300 oleh dua orang); 125 ulasan latih/validasi terverifikasi | Keputusan kelompok; beban anotasi | B1 dan Gemini dievaluasi pada 150 ulasan; kappa antar-anotator diganti kesepakatan dengan Gemini |
+| 8 Des 2026 | Seluruh 500 label latih/validasi diverifikasi empat anggota (125 per orang); B1, B4, B2, dan B2-L dilatih ulang pada `verified.csv` baru; hasil lama dipertahankan di `colab_v1` | Menyelesaikan rencana verifikasi; sebelumnya 375 label masih Gemini mentah | Sudah diulang: lihat [results/verifikasi_500](../../results/verifikasi_500/README.md). Anotator kedua untuk set uji tidak dikerjakan |
 
 ## Rujukan
 
@@ -524,3 +536,16 @@ Daftar lengkap beserta temuan dan status pemeriksaan ada di
 - Model Ollama untuk 6 GB VRAM: https://localaimaster.com/vram/best-ollama-models-6gb-vram
 - Kamus slang: https://github.com/nasalsabila/kamus-alay
 - PeduliLindungi menjadi SATUSEHAT Mobile: https://covid19.go.id/en/artikel/2023/03/01/mulai-1-maret-2023-pedulilindungi-menjadi-satusehat-mobile
+
+## Pelaksanaan aktual (8 Desember 2026)
+
+| Hal | Rancangan | Terlaksana | Dampak pada klaim |
+|---|---|---|---|
+| Set uji | 300 ulasan, dua anotator, adjudikasi pihak ketiga | 150 ulasan, satu anotator (Jap), tanpa label LLM | Tidak ada kappa antar-anotator; bias satu orang tidak dapat diukur; selisih kecil antar model sulit dibedakan pada 150 ulasan |
+| Verifikasi | 500 ulasan, satu pemeriksa per ulasan | 500 ulasan, empat pemeriksa masing-masing 125 | Tiap ulasan satu pemeriksa, jadi konsistensi antar-pemeriksa tidak terukur. Geraldyn menerapkan aturan "perbandingan dengan aplikasi lama" lebih luas daripada yang lain |
+| Pelatihan | Sekali pada label terverifikasi | Dua putaran: label dengan 125 verifikasi (17 November) dan 500 verifikasi (8 Desember) | Kedua hasil dilaporkan; yang kedua adalah acuan terkini |
+| B2-L | Batch 8, akumulasi 2 | Micro-batch 4, akumulasi 4 di T4 | Dicatat di manifest; hasil lama dan baru memakai konfigurasi sama |
+| Qwen | Melabeli 300 ulasan uji | Memprediksi 150 ulasan uji manual | Sama dengan model lain |
+
+Hasil verifikasi dan pelatihan ulang ada di
+[results/verifikasi_500](../../results/verifikasi_500/README.md).

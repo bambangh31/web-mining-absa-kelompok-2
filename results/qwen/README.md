@@ -1,5 +1,9 @@
 # Hasil aktual Qwen melalui Ollama
 
+> **Catatan 8 Desember 2026:** Qwen tidak dilatih, jadi skor di bawah tidak berubah
+> oleh verifikasi penuh label latih. Keterangan "375 label latih/validasi belum
+> diverifikasi" sudah tidak berlaku; lihat [`../verifikasi_500/`](../verifikasi_500/README.md).
+
 Paket `hasil_qwen_lengkap.zip` diterima 17 November 2026. Pelatihan tidak
 dilakukan; pengguna menjalankan inferensi Qwen3.5:4b pada Colab Tesla T4.
 Isi sumber ada di `colab_v1/`, audit lokal di `verifikasi.json`.

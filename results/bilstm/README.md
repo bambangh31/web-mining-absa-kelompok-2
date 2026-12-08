@@ -1,5 +1,10 @@
 # Hasil aktual BiLSTM dan fastText
 
+> **Catatan 8 Desember 2026:** hasil di folder ini memakai label latih sebelum
+> verifikasi penuh (hanya 125 dari 500 label diperiksa manusia). Hasil setelah
+> verifikasi penuh ada di [`../verifikasi_500/`](../verifikasi_500/README.md); folder ini
+> dipertahankan sebagai pembanding dan tidak diubah.
+
 Paket `hasil_bilstm_lengkap.zip` diterima dari pengguna pada 17 November 2026.
 Isi asli disimpan di `colab_v1/`; `verifikasi.json` memuat hash ZIP, manifest,
 konfigurasi, dan metrik yang dihitung ulang. Pelatihan dilakukan pengguna di Colab T4.

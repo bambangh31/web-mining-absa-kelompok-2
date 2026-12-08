@@ -1,5 +1,12 @@
 # Laporan proyek
 
+> **Catatan 8 Desember 2026:** laporan Week 12 dan 13 di bawah disusun pada
+> 14-17 November 2026 dengan label latih yang baru 125 dari 500 ulasannya
+> diperiksa manusia, dan tidak diubah. Hasil setelah verifikasi penuh (B4 0,433,
+> B2 0,790, B2-L 0,782, B1-LR/SVM/NB 0,697/0,706/0,627; Gemini 0,842 dan Qwen
+> 0,741 tetap) ada di [results/verifikasi_500](../../results/verifikasi_500/README.md).
+> Pengumpulan laporan week 13 sudah dikonfirmasi kelompok.
+
 ## Laporan utama untuk week 13
 
 - [Laporan pertama week 13 (.docx)](Week_13_Laporan_Pertama_ABSA_SATUSEHAT.docx):

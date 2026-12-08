@@ -1,5 +1,10 @@
 # Hasil aktual IndoBERT large
 
+> **Catatan 8 Desember 2026:** hasil di folder ini memakai label latih sebelum
+> verifikasi penuh (hanya 125 dari 500 label diperiksa manusia). Hasil setelah
+> verifikasi penuh ada di [`../verifikasi_500/`](../verifikasi_500/README.md); folder ini
+> dipertahankan sebagai pembanding dan tidak diubah.
+
 ZIP `hasil_indobert_large_lengkap.zip` diterima 17 November 2026; isi asli di `colab_v1/`, hash dan pemeriksaan di `verifikasi.json`. Pelatihan dilakukan pengguna di Colab; skor dihitung ulang dari prediksi.
 
 | Seed | F1 pasangan uji | F1 pasangan validasi | Epoch terbaik / total |

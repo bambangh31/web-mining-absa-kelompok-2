@@ -3,6 +3,12 @@
 Catatan awal: 1 November 2026. Ini adalah status fondasi repository;
 pembaruan berikutnya mengikuti commit dan pekerjaan nyata.
 
+Bagian bertanggal di bawah adalah catatan pada tanggalnya dan tidak diubah
+setelahnya. **Status terkini ada di
+[Verifikasi 500 ulasan lengkap (8 Desember 2026)](#verifikasi-500-ulasan-lengkap-8-desember-2026)**
+(bagian terakhir); angka sebelum tanggal itu memakai label latih yang baru
+125 dari 500 ulasannya diperiksa manusia.
+
 ## Sudah tersedia
 
 | Bagian | Hasil | Batas |
@@ -191,8 +197,10 @@ CSV prediksi cocok. Semua 14 metrik dihitung ulang dan identik dengan paket.
 Audit kutipan mencatat 38 masalah pada 28 ulasan (17 frasa aspek, 21 bukti).
 Tidak ada perubahan label setelah melihat skor. [Audit lengkap](../../results/qwen/README.md).
 Laporan Week 12/13 serta confusion matrix delapan model telah diperbarui.
-Seluruh model kini memiliki hasil; 375 label latih/validasi, sisa rencana
-150 ulasan uji, anotator kedua, dan waktu verifikasi masih perlu dilengkapi.
+Seluruh model kini memiliki hasil. Pada tanggal itu 375 label latih/validasi
+belum diverifikasi; hal itu diselesaikan pada 8 Desember 2026 (bagian akhir).
+Sisa rencana 150 ulasan uji dan anotator kedua tidak dikerjakan (lihat
+keputusan satu anotator).
 
 ## Verifikasi 500 ulasan lengkap (8 Desember 2026)
 
@@ -210,5 +218,20 @@ hasil B1 yang dilatih ulang, dan langkah yang tersisa ada di
   (tiga seed: 0,809; 0,768; 0,770). Gemini
   (0,842) tetap tertinggi. Hasil lama tetap di `colab_v1`; hasil baru di
   `colab_v2`.
-- Label uji tetap satu anotator (150 ulasan). `method-decisions.md` belum
-  disesuaikan dengan keputusan satu anotator.
+- Label uji tetap satu anotator (150 ulasan, Jap). 150 ulasan `gold_test`
+  lain tidak berlabel manusia dan tidak dipakai. Anotator kedua tidak
+  dikerjakan, sehingga kappa antar-anotator tidak ada; yang tersedia adalah
+  kesepakatan manual vs Gemini dan tingkat koreksi verifikasi.
+- Ketiga seed B2-L berasal dari dua sesi Colab (seed 42 sesi pertama; seed 43
+  dan 44 sesi kedua) dengan commit dan hash masukan yang sama. Seed 42 lebih
+  tinggi (0,809) daripada seed 43 dan 44 (0,768; 0,770).
+- Dokumen metode, alur anotasi, pipeline, README, dan README hasil lama
+  disesuaikan pada 8 Desember 2026. Laporan Week 12/13 (DOCX/PDF) tidak
+  diubah karena merupakan dokumen yang sudah disusun; angka barunya ada di
+  README repository dan [results/verifikasi_500](../../results/verifikasi_500/README.md).
+
+### Tahap berikutnya (diperbarui 8 Desember 2026)
+
+- Artikel bahasa Indonesia (week 15) dari hasil aktual.
+- Slide tidak dikerjakan sesuai arahan dosen.
+- Penyelesaian PR Dependabot dan pembersihan cabang lama.

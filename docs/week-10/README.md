@@ -1,5 +1,10 @@
 # Bahan week 10: usulan topik dan metode
 
+> Catatan 8 Desember 2026: pelaksanaan menyimpang dari rancangan ini pada dua
+> hal: set uji berlabel manusia hanya 150 ulasan dengan satu anotator (rancangan:
+> 300 ulasan, dua anotator), dan seluruh 500 label latih/validasi diverifikasi
+> empat anggota. Lihat [pelaksanaan aktual](../project/method-decisions.md#pelaksanaan-aktual-8-desember-2026).
+>
 > Catatan 6 November 2026: metode diubah setelah masukan dosen. Label latih
 > berasal dari label LLM yang diverifikasi, encoder memakai IndoBERT-p1, dan
 > P1/P2 dihapus. Dokumen ini disimpan sebagai usulan week 10; keputusan yang
