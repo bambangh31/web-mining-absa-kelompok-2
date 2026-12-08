@@ -144,3 +144,27 @@ dan `results/kesepakatan/ringkasan.json` dihitung dari berkas di Windows (akhir
 baris CRLF). Hash di notebook (`e4fd03e264430846ab8b25eaa42deee2a32c3a8daca48dac5c07571b41988949`)
 dihitung dari isi di Git (LF), karena Colab mengunduh dari Git. Notebook 03, 04,
 dan 05 sudah diperbarui ke commit `ce26de6` dan hash baru.
+
+## Analisis keluhan per aspek dan per versi (diulang pada label baru)
+
+Analisis RQ3 diulang dengan `src/version_analysis.py` setelah seluruh 500 label
+latih/validasi diverifikasi, dengan keluaran di `analisis_versi/` dan
+`figures/keluhan_per_versi.png`:
+
+```text
+python src/version_analysis.py --test-metrics results/verifikasi_500/evaluasi_semua/metrik.json --out results/verifikasi_500/analisis_versi
+```
+
+- Label manusia kini 650 ulasan (150 uji + 500 latih/validasi), sebelumnya
+  275. Urutan keluhan: performa 31,8%, pembaruan aplikasi 30,9%, akun login
+  28,0%, fitur kesehatan 20,0%, registrasi data 16,0%. Tiga teratas
+  berinterval tumpang tindih; sebelumnya pembaruan aplikasi berada di puncak.
+- B1-LR baru (`C` = 1) dipakai untuk 32.843 ulasan bersih; lima aspek yang
+  F1 pasangan ujinya di atas 0,6 ditampilkan (sama dengan sebelumnya). Puncak
+  per aspek bergeser sedikit pada registrasi data (6.2.2) dan pembaruan
+  aplikasi tetap di 5.3.2 (51,2%).
+- Perubahan kode: kolom `sumber` pada `ringkasan.json` sebelumnya tertulis
+  tetap "150 uji manual + 125 latih/validasi terverifikasi"; sekarang dihitung
+  dari data. Hasil lama di `results/analisis_versi/` tidak diubah.
+- Angka per versi bersifat indikatif karena berasal dari prediksi model
+  dengan F1 pasangan 0,67 sampai 0,83.
