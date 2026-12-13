@@ -138,6 +138,7 @@ def cmd_label(args):
     items = [(rid, clean_map[rid]["text_llm"]) for rid in new_ids if rid in clean_map]
     originals = {rid: raw_map[rid]["content"] for rid, _ in items if rid in raw_map}
 
+    llm_label.load_env()
     run_dir = out_dir / "llm_runs" / f"{args.backend}_{llm_label.safe_name(args.model)}"
     results = llm_label.label_reviews(
         items=items,
@@ -152,8 +153,8 @@ def cmd_label(args):
     llm_rows = []
     mention_rows = []
     for rid, _ in items:
-        cleaned = llm_label.clean_mentions(rid, results[rid], originals.get(rid, ""))
-        agg = llm_label.aggregate_mentions(cleaned)
+        cleaned, _issues = llm_label.clean_mentions(rid, results[rid], originals.get(rid, ""))
+        agg = llm_label.aggregate_mentions([(m["aspek"], m["label"]) for m in cleaned])
         row = {
             "reviewId": rid,
             "model": args.model,
