@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-13T11:26:39.942820+00:00",
+  "seed": 102,
+  "source_split_v1": "data\\annotations\\split.csv",
+  "source_split_v1_sha256": "67036c5db3ceb2188e4c06c76df4eb1b48199aaa3802c1f323dc14e1b04254ea",
+  "split_v2_sha256": "6247d4b300626b4bd3d1d15aa701cfe40613d2294876c0104311ec13b82b3000",
+  "added_train": 800,
+  "added_val": 200,
+  "remaining_unlabelled_test": 150,
+  "counts_v2": {
+    "gold_test": 300,
+    "silver": 30185,
+    "kalibrasi": 50,
+    "gold_train": 1200,
+    "gold_val": 300
+  }
+}
