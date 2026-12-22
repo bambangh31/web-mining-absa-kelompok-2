@@ -4,4 +4,4 @@
 # Google Colab sudah memiliki torch; cukup pasang transformers.
 -r requirements.txt
 torch>=2.12
-transformers==5.22.2
+transformers==5.25.0
